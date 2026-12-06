@@ -18,15 +18,5 @@
     "width": 1050,
     "height": 1400,
     "position": "50% 50%"
-  },
-  {
-    "id": "personal-01",
-    "src": "assets/images/portraits/personal-01.webp",
-    "thumbnail": "assets/images/portraits/personal-01-thumb.webp",
-    "label": "Outdoors",
-    "alt": "Hanmo Chen outdoors beside a stone wall",
-    "width": 1400,
-    "height": 933,
-    "position": "50% 50%"
   }
 ]

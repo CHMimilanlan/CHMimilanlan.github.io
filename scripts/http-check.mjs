@@ -10,7 +10,7 @@ for (const route of ['/', '/photography.html', '/data/content.js', '/styles.css'
   assert.ok((await response.arrayBuffer()).byteLength > 0, route);
   console.log(`200 ${route}`);
 }
-for (const route of ['/research/resume-text.txt', '/research/resume-page-1.png', '/assets/images/hanmo-chen.webp', '/assets/images/portraits/personal-03.webp', '/assets/images/portraits/personal-04.webp', '/.git/config', '/does-not-exist.html']) {
+for (const route of ['/research/resume-text.txt', '/research/resume-page-1.png', '/assets/images/hanmo-chen.webp', '/assets/images/portraits/personal-01.webp', '/assets/images/portraits/personal-01-thumb.webp', '/assets/images/portraits/personal-03.webp', '/assets/images/portraits/personal-04.webp', '/.git/config', '/does-not-exist.html']) {
   const response = await fetch(base + route, { signal: AbortSignal.timeout(5000) });
   assert.equal(response.status, 404, `Private/missing file must not be served: ${route}`);
 }

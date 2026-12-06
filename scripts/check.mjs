@@ -56,7 +56,7 @@ for (const institution of [...profile.education, ...profile.experience]) {
 const home = await readFile(path.join(dist, 'index.html'), 'utf8');
 assert(!home.includes('FIGURE FROM THE ORIGINAL PAPER'), 'The obsolete paper figure label is still rendered.');
 assert(home.indexOf('id="about"') < home.indexOf('id="news"') && home.indexOf('id="news"') < home.indexOf('id="publications"'), 'News must appear between About and Publications.');
-assert(portraits.length === 3, 'The three selected personal photos must be available.');
+assert(portraits.length === 2, 'The two selected personal photos must be available.');
 assert(profile.portrait === portraits[0]?.src && !home.includes('assets/images/hanmo-chen.webp'), 'The homepage must use the supplied personal photos.');
 for (const photo of portraits) {
   assert(photo.alt && photo.label && photo.width > 0 && photo.height > 0, `Incomplete personal photo: ${photo.id}`);
@@ -81,7 +81,7 @@ const css = await readFile(path.join(dist, 'styles.css'), 'utf8');
 for (const match of css.matchAll(/url\(\s*['"]?(assets\/[^)'"\s]+)['"]?\s*\)/g)) {
   try { await access(path.join(dist, match[1])); } catch { failures.push(`Missing CSS asset: ${match[1]}`); }
 }
-for (const privatePath of ['research', 'resume-text.txt', 'resume-page-1.png', 'assets/images/hanmo-chen.webp', '.git', 'qa']) {
+for (const privatePath of ['research', 'resume-text.txt', 'resume-page-1.png', 'assets/images/hanmo-chen.webp', 'assets/images/portraits/personal-01.webp', 'assets/images/portraits/personal-01-thumb.webp', '.git', 'qa']) {
   try { await access(path.join(dist, privatePath)); failures.push(`Private working material was included: ${privatePath}`); } catch { /* Expected. */ }
 }
 if (failures.length) { console.error(failures.map(message => `FAIL: ${message}`).join('\n')); process.exitCode = 1; }
