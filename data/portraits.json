@@ -18,5 +18,15 @@
     "width": 1050,
     "height": 1400,
     "position": "50% 50%"
+  },
+  {
+    "id": "personal-06",
+    "src": "assets/images/portraits/personal-06.webp",
+    "thumbnail": "assets/images/portraits/personal-06-thumb.webp",
+    "label": "At ICML",
+    "alt": "Hanmo Chen standing beside a research poster at ICML",
+    "width": 1400,
+    "height": 1050,
+    "position": "12% 50%"
   }
 ]

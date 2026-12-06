@@ -56,7 +56,7 @@ for (const institution of [...profile.education, ...profile.experience]) {
 const home = await readFile(path.join(dist, 'index.html'), 'utf8');
 assert(!home.includes('FIGURE FROM THE ORIGINAL PAPER'), 'The obsolete paper figure label is still rendered.');
 assert(home.indexOf('id="about"') < home.indexOf('id="news"') && home.indexOf('id="news"') < home.indexOf('id="publications"'), 'News must appear between About and Publications.');
-assert(portraits.length === 2, 'The two selected personal photos must be available.');
+assert(portraits.length === 3, 'The three selected personal photos must be available.');
 assert(profile.portrait === portraits[0]?.src && !home.includes('assets/images/hanmo-chen.webp'), 'The homepage must use the supplied personal photos.');
 for (const photo of portraits) {
   assert(photo.alt && photo.label && photo.width > 0 && photo.height > 0, `Incomplete personal photo: ${photo.id}`);
