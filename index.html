@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F5F1">
+  <meta name="description" content="Hanmo Chen, a researcher at Xidian University exploring audio-visual generation, human motion, efficient video diffusion, and computational imaging.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hanmo Chen · Light, motion & intelligence">
+  <meta property="og:description" content="Research, selected publications, and a personal collection of observations.">
+  <title>Hanmo Chen · Personal Observatory</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="reading.css">
+  <script src="theme.js"></script>
+  <script src="data/content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Hanmo Chen home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13"/><ellipse cx="20" cy="20" rx="6" ry="16" transform="rotate(40 20 20)"/><path d="M3 20h34"/><circle class="brand-dot" cx="30" cy="10" r="3"/></svg></span><span>hanmo<span class="brand-period">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#about" data-section="about">About</a><a href="#news" data-section="news">News</a><a href="#publications" data-section="publications">Publications</a><a href="#experience" data-section="experience">Experience</a><a href="photography.html">Photography</a></nav>
+    <div class="header-actions"><a class="header-contact" href="#contact">Let’s talk</a><button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"/></svg></button><button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#about">About Me</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Education & Experience</a><a href="photography.html">Photography</a><a href="#contact">Get in touch</a></nav>
+  <main id="main">
+    <section class="hero section-shell" id="about" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow hero-eyebrow"><span class="tiny-aperture" aria-hidden="true"></span> ABOUT ME / MULTIMODAL AI</div>
+        <div class="name-line"><h1 id="hero-title">Hanmo <span>Chen<span class="name-period">.</span></span></h1><span class="chinese-name" lang="zh-CN">陈翰墨</span></div>
+        <p class="hero-statement">My work connects<br><em>video, sound & motion.</em></p>
+        <p class="hero-bio">I’m a master’s student at the Hangzhou Institute of <a href="https://www.xidian.edu.cn/" target="_blank" rel="noopener noreferrer">Xidian University</a>, advised by <span class="inline-emphasis">Prof. Cheng Deng</span>.</p>
+        <div class="hero-focus about-focus" aria-label="Research focus"><span>Joint video–audio generation</span><span>Multimodal understanding & generation</span><span>Human motion modeling</span></div>
+        <a class="hero-next" href="#research-world-models"><span>EXPLORING NEXT</span><strong>World models & embodied intelligence</strong></a>
+        <div class="about-more"><p>I study spatially aligned stereo audio, motion–language correspondence, and efficient video diffusion. I’m also beginning to explore world models and embodied intelligence as a new research direction.</p><p>Alongside research, I develop astronomical imaging algorithms for image enhancement, star detection, registration, and deep-sky stacking.</p></div>
+        <div class="hero-actions"><a class="button button-primary" href="#publications">Explore selected work</a><a class="text-link" href="#contact">Get in touch<span class="link-line" aria-hidden="true"></span></a></div>
+        <div class="hero-socials"><a href="https://scholar.google.com/citations?user=ILchZZIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a><span aria-hidden="true">/</span><a href="https://github.com/CHMimilanlan" target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">/</span><a href="mailto:hmc@stu.xidian.edu.cn">Email</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-orbit orbit-one" aria-hidden="true"></div><div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+        <div class="portrait-card" role="region" aria-label="Personal photographs">
+          <div class="portrait-topline"><span>THE PERSON BEHIND THE WORK</span><span class="viewfinder" aria-hidden="true"></span></div>
+          <button class="portrait-window" id="portrait-switch" type="button" aria-label="Click photo to show the next image"><img id="portrait-image" src="assets/images/portraits/personal-02.webp" alt="Hanmo Chen in a snowy mountain landscape" width="1400" height="787" style="object-position:35% 50%" fetchpriority="high"><span class="portrait-corner corner-tl" aria-hidden="true"></span><span class="portrait-corner corner-br" aria-hidden="true"></span><span class="portrait-switch-hint" aria-hidden="true">Click to switch</span></button>
+          <div class="portrait-caption"><span>Hanmo Chen <span lang="zh-CN">/ 陈翰墨</span></span><span class="portrait-position" id="portrait-position" aria-live="polite" aria-atomic="true">1 / 3</span></div>
+          <div class="portrait-thumbnails" role="group" aria-label="Choose a personal photo"><!-- PORTRAIT_CHOICES --></div>
+          <div class="portrait-navigation"><button id="portrait-previous" type="button" aria-label="Show previous personal photo">Previous</button><span id="portrait-label">Mountain light</span><button id="portrait-next" type="button" aria-label="Show next personal photo">Next</button></div>
+        </div>
+        <span class="visual-caption">A little curiosity goes a long way.</span>
+      </div>
+      <div class="hero-footnote"><span>Researcher. Builder. Observer.</span><span>Based in Hangzhou, China</span></div>
+    </section>
+
+    <nav class="section-map section-shell" aria-label="Explore this page">
+      <a href="#research-title"><span class="map-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="m8 8 3 7m5-7-3 7M9 6h6"/></svg></span><span><strong>Research</strong><small>Four connected directions</small></span></a>
+      <a href="#news"><span class="map-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h6m-6 4h10m-10 4h10M17 8h0"/></svg></span><span><strong>News</strong><small>Recent updates & milestones</small></span></a>
+      <a href="#publications"><span class="map-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM14 3v5h5M9 12h6m-6 4h6"/></svg></span><span><strong>Publications</strong><small>Start with selected work</small></span></a>
+      <a href="#experience"><span class="map-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 13h18M10 13v3h4v-3"/></svg></span><span><strong>Experience</strong><small>Education & industry</small></span></a>
+    </nav>
+
+    <section class="section section-shell research-intro chapter-research" id="research" aria-labelledby="research-title">
+      <div class="section-heading chapter-heading reveal"><div class="chapter-title"><span class="chapter-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="m8 8 3 7m5-7-3 7M9 6h6"/></svg></span><div><p class="eyebrow">WHAT I WORK ON</p><h2 id="research-title">Research <em>interests.</em></h2></div></div><p class="section-intro">Understanding and generating<br>coherent worlds across modalities.</p></div>
+      <div class="interest-grid">
+        <article class="interest-item interest-audio reveal"><div class="interest-card-top"><div class="interest-graphic signal-graphic" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="interest-label">VIDEO + AUDIO</span></div><h3>Joint video–audio generation</h3><p>Stereo audio and video with consistent source positions and synchronized motion.</p></article>
+        <article class="interest-item interest-multimodal reveal"><div class="interest-card-top"><div class="interest-graphic light-graphic" aria-hidden="true"><span></span><i></i><b></b></div><span class="interest-label">ACROSS MODALITIES</span></div><h3>Multimodal understanding & generation</h3><p>Motion–language alignment, physically plausible video, and efficient video diffusion.</p></article>
+        <article class="interest-item interest-motion reveal"><div class="interest-card-top"><div class="interest-graphic motion-graphic" aria-hidden="true"><svg viewBox="0 0 110 65"><g><circle cx="33" cy="10" r="5"/><path d="m33 16 2 20-13 19m13-19 18 14M34 24 17 31m17-7 15-8"/></g><g><circle cx="66" cy="9" r="5"/><path d="m66 15-4 20-18 17m18-17 15 22M64 23 48 17m16 6 18 8"/></g></svg></div><span class="interest-label">HUMAN MOTION</span></div><h3>Human motion modeling</h3><p>Motion capture, generation, and style transfer that preserve action content.</p></article>
+        <article class="interest-item interest-emerging reveal" id="research-world-models"><div class="interest-card-top"><div class="interest-graphic world-graphic" aria-hidden="true"><svg viewBox="0 0 110 65"><path d="m15 37 40-20 40 20-40 21ZM15 37v11l40 16 40-16V37M55 17v41M35 27l40 20M75 27 35 47"/><circle cx="55" cy="8" r="4"/><path d="M55 12v5M25 32l15-8m30 0 15 8"/></svg></div><span class="interest-status">New research direction</span></div><h3>World models & embodied intelligence</h3><p>I’m beginning to explore this direction, building on multimodal generation and human motion.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-shell news-section chapter-news" id="news" aria-labelledby="news-title"><div class="section-heading chapter-heading reveal"><div class="chapter-title"><span class="chapter-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h6m-6 4h10m-10 4h10M17 8h0"/></svg></span><div><p class="eyebrow">RECENT UPDATES</p><h2 id="news-title">News & <em>milestones.</em></h2></div></div><p class="section-intro">Research, education,<br>and professional milestones.</p></div><div class="news-board" id="news-list"><!-- NEWS --></div></section>
+
+    <section class="publications-section chapter-publications" id="publications" aria-labelledby="publications-title"><div class="section-shell section">
+      <div class="section-heading chapter-heading reveal"><div class="chapter-title"><span class="chapter-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM14 3v5h5M9 12h6m-6 4h6"/></svg></span><div><p class="eyebrow">TWO RESEARCH HIGHLIGHTS</p><h2 id="publications-title">Selected <em>publications.</em></h2></div></div><a class="subtle-link" href="https://scholar.google.com/citations?user=ILchZZIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
+      <div class="publication-toolbar"><div class="filter-group" role="group" aria-label="Filter publications"><button class="filter-button is-active" type="button" data-paper-filter="all" aria-pressed="true">All topics</button><button class="filter-button" type="button" data-paper-filter="motion" aria-pressed="false">Human motion</button><button class="filter-button" type="button" data-paper-filter="video" aria-pressed="false">Video generation</button><button class="filter-button" type="button" data-paper-filter="audio" aria-pressed="false">Audio &amp; vision</button><button class="filter-button" type="button" data-paper-filter="robotics" aria-pressed="false">Robotics & sensing</button></div><span class="publication-count" id="publication-count" aria-live="polite">6 papers</span></div>
+      <div class="publication-list" id="publication-list"><!-- PUBLICATIONS --></div>
+      <p class="publication-source-note">Full titles, authors, and research summaries are shown for every paper. Select a figure to view the original image.</p>
+    </div></section>
+
+    <section class="section section-shell chapter-journey" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading chapter-heading reveal"><div class="chapter-title"><span class="chapter-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 13h18M10 13v3h4v-3"/></svg></span><div><p class="eyebrow">RESEARCH MEETS PRACTICE</p><h2 id="experience-title">Education & <em>experience.</em></h2></div></div><p class="section-intro">Academic foundations.<br>Ideas put into practice.</p></div>
+      <div class="journey-layout"><div class="journey-column education-panel"><h3 class="journey-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5Zm4 2v6c3 3 9 3 12 0v-6M22 9v8"/></svg>Education</h3><div class="timeline" id="education-list"><!-- EDUCATION --></div></div><div class="journey-column industry-panel"><h3 class="journey-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 13h18"/></svg>Experience</h3><div class="timeline" id="experience-list"><!-- EXPERIENCE --></div></div></div>
+      <div class="toolbox"><span class="eyebrow">MY TOOLBOX</span><div id="skills-list"><!-- SKILLS --></div></div>
+    </section>
+    <section class="section section-shell chapter-awards" id="awards" aria-labelledby="awards-title"><div class="section-heading chapter-heading reveal"><div class="chapter-title"><span class="chapter-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8M10 9l1.5 1.5L14 7"/></svg></span><div><p class="eyebrow">A FEW MILESTONES</p><h2 id="awards-title">Awards & <em>Recognition.</em></h2></div></div></div><div class="award-list" id="awards-list"><!-- AWARDS --></div></section>
+
+    <section class="photography-teaser section-shell reveal" aria-labelledby="photography-title"><div class="teaser-illustration" aria-hidden="true"><div class="teaser-window"><span class="landscape-sun"></span><span class="landscape-mountain mountain-back"></span><span class="landscape-mountain mountain-front"></span><span class="landscape-water"></span></div><span class="teaser-cross cross-one">+</span><span class="teaser-cross cross-two">+</span><span class="teaser-caption">ANOTHER WAY OF SEEING</span></div><div class="teaser-copy"><p class="eyebrow">BEYOND THE RESEARCH</p><h2 id="photography-title">Some things are<br>better <em>seen.</em></h2><p>Photography is another space for observation. A place for light, small details, and moments worth keeping.</p><p class="teaser-collection-count"><!-- PHOTO_TEASER_COUNT --></p><a class="button button-outline" href="photography.html">Visit my photography collection</a></div></section>
+
+    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title"><div class="contact-orbit" aria-hidden="true"><span></span><i></i></div><p class="eyebrow">GOOD IDEAS START WITH A CONVERSATION</p><h2 id="contact-title">Let’s connect<br>the <em>dots.</em></h2><p class="contact-intro">For research, collaboration, or a thoughtful hello.</p><div class="contact-email-row"><a class="contact-email" href="mailto:hmc@stu.xidian.edu.cn">hmc@stu.xidian.edu.cn</a><button class="icon-button copy-email" type="button" aria-label="Copy email address" data-copy="hmc@stu.xidian.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></svg></button></div><div class="contact-socials"><a href="https://scholar.google.com/citations?user=ILchZZIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://github.com/CHMimilanlan" target="_blank" rel="noopener noreferrer">GitHub</a><a href="photography.html">Photography</a></div></section>
+  </main>
+  <footer class="site-footer section-shell"><a class="footer-name" href="./">Hanmo Chen<span>.</span></a><p>Light, motion & a little curiosity.</p><span>© <span data-year>2026</span> Hanmo Chen</span></footer>
+  <dialog class="media-dialog" id="media-dialog" aria-labelledby="media-dialog-title"><div class="dialog-topbar"><h2 id="media-dialog-title">Research figure</h2><button class="icon-button dialog-close" type="button" aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><img id="media-dialog-image" src="" alt=""><p id="media-dialog-caption"></p></dialog>
+  <dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-dialog-title"><div class="dialog-topbar"><h2 id="citation-dialog-title">Cite this work</h2><button class="icon-button dialog-close" type="button" aria-label="Close citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><pre id="citation-code"></pre><button class="button button-primary" id="copy-citation" type="button">Copy BibTeX</button></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

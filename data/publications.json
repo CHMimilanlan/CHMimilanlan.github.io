@@ -1,0 +1,298 @@
+[
+  {
+    "id": "stereo",
+    "title": "Hear the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation",
+    "authors": [
+      "Hanmo Chen",
+      "Chengcheng Liu",
+      "Tianxiao Chen",
+      "Zheyu Zhang",
+      "Siming Zheng",
+      "Jinwei Chen",
+      "Xu Yang",
+      "Cheng Deng",
+      "Bo Li",
+      "Peng-Tao Jiang"
+    ],
+    "authorPosition": 1,
+    "authorCount": 10,
+    "equalContributionAuthors": [
+      "Hanmo Chen",
+      "Chengcheng Liu"
+    ],
+    "year": 2026,
+    "publishedDate": "2026-09-30",
+    "updatedDate": "2026-10-12",
+    "venue": "arXiv preprint",
+    "publicationStatus": "Preprint",
+    "distinction": null,
+    "publicationType": "preprint",
+    "paper": "https://arxiv.org/abs/2609.38748",
+    "pdf": "https://arxiv.org/pdf/2609.38748",
+    "doi": "https://doi.org/10.48550/arXiv.2609.38748",
+    "project": "https://vivocameraresearch.github.io/Stereo-Bind-Project/",
+    "projectLabel": "Project page",
+    "code": "https://github.com/vivoCameraResearch/StereoBind",
+    "image": "assets/papers/stereo-overview.webp",
+    "imageCaption": "StereoBind aligns visible motion with the evolving location of generated stereo audio. Figure 1, official project page.",
+    "imageSource": "https://vivocameraresearch.github.io/Stereo-Bind-Project/media/teaser.jpg",
+    "summary": "Binding visual source trajectories to stereo sound generation through motion-conditioned audiovisual representations, absolute track encoding and relative spatial attention.",
+    "topic": [
+      "video",
+      "audio"
+    ],
+    "keywords": [
+      "Stereo Audio",
+      "Spatial Correspondence",
+      "Video-Audio Generation"
+    ],
+    "bibtex": "@misc{chen2026stereo,\n  title={Hear the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation},\n  author={Chen, Hanmo and Liu, Chengcheng and Chen, Tianxiao and Zhang, Zheyu and Zheng, Siming and Chen, Jinwei and Yang, Xu and Deng, Cheng and Li, Bo and Jiang, Peng-Tao},\n  year={2026},\n  eprint={2609.38748},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2609.38748}\n}",
+    "sources": [
+      "https://arxiv.org/abs/2609.38748",
+      "https://arxiv.org/html/2609.38748v3",
+      "https://vivocameraresearch.github.io/Stereo-Bind-Project/",
+      "https://github.com/vivoCameraResearch/StereoBind"
+    ],
+    "verificationNote": "Exact title, all ten authors, submission date and version-3 date are verified against arXiv. Hanmo Chen appears first; the manuscript explicitly marks Hanmo Chen and Chengcheng Liu as equal contributors. The official GitHub repository vivoCameraResearch/StereoBind was verified on 2026-12-05: its README identifies it as the official repository, matches the paper title, and links to the existing official project page. The project page's older Code URL pending text is superseded by the verified repository link; no claim about completeness of the code release is made. No conference or journal acceptance is inferred. Figure 1 was downloaded from the official project and visually matched to the paper's teaser. Keywords derive from the title, abstract and Method sections 4.1-4.4."
+  },
+  {
+    "id": "astf",
+    "title": "AStF: Motion Style Transfer via Adaptive Statistics Fusor",
+    "authors": [
+      "Hanmo Chen",
+      "Chenghao Xu",
+      "Jiexi Yan",
+      "Cheng Deng"
+    ],
+    "equalContributionAuthors": [
+      "Hanmo Chen",
+      "Chenghao Xu"
+    ],
+    "year": 2025,
+    "venue": "ACM Multimedia 2025",
+    "distinction": null,
+    "publicationType": "conference",
+    "paper": "https://arxiv.org/abs/2511.04192",
+    "pdf": "https://arxiv.org/pdf/2511.04192",
+    "doi": "https://doi.org/10.1145/3746027.3754938",
+    "project": "https://github.com/CHMimilanlan/AStFResultGallery",
+    "projectLabel": "Results gallery",
+    "code": "https://github.com/CHMimilanlan/AStF",
+    "image": "assets/papers/astf-overview.webp",
+    "imageCaption": "Motion style transfer with Adaptive Statistics Fusor. Figure 1, paper page 1.",
+    "imageSource": "https://arxiv.org/pdf/2511.04192",
+    "summary": "Transferring motion style while preserving action content, using higher-order motion statistics, disentanglement and adaptive multi-statistics attention.",
+    "topic": "motion",
+    "bibtex": "@inproceedings{chen2025astf,\n  title={AStF: Motion Style Transfer via Adaptive Statistics Fusor},\n  author={Chen, Hanmo and Xu, Chenghao and Yan, Jiexi and Deng, Cheng},\n  booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},\n  pages={5557--5566},\n  year={2025},\n  doi={10.1145/3746027.3754938},\n  url={https://arxiv.org/abs/2511.04192}\n}",
+    "sources": [
+      "https://arxiv.org/abs/2511.04192",
+      "https://github.com/CHMimilanlan/AStF",
+      "https://github.com/CHMimilanlan/AStFResultGallery"
+    ],
+    "verificationNote": "Venue, authors, shared first authorship and DOI verified in the paper and official code repository. The linked project is the authors' official results gallery, not a separate standalone hosted project website.",
+    "topicLabel": "Motion Style Transfer",
+    "keywords": [
+      "Motion Style Transfer",
+      "Higher-Order Statistics",
+      "Temporal Consistency"
+    ],
+    "rankings": [
+      {
+        "type": "ccf",
+        "label": "CCF-A",
+        "source": "https://www.ccf.org.cn/Academic_Evaluation/CGAndMT/",
+        "note": "CCF A-class conference: ACM International Conference on Multimedia (Computer Graphics and Multimedia)",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "pst",
+    "title": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+    "authors": [
+      "Hanmo Chen",
+      "Guangtao Lyu",
+      "Chenghao Xu",
+      "Jiexi Yan",
+      "Xu Yang",
+      "Cheng Deng"
+    ],
+    "year": 2026,
+    "venue": "ICML 2026",
+    "distinction": "Spotlight",
+    "publicationType": "conference",
+    "paper": "https://arxiv.org/abs/2601.21904",
+    "pdf": "https://arxiv.org/pdf/2601.21904",
+    "conference": "https://icml.cc/virtual/2026/poster/63996",
+    "openreview": "https://openreview.net/forum?id=RuTNWE1wr7",
+    "project": null,
+    "code": null,
+    "image": "assets/papers/pst-overview.webp",
+    "imageCaption": "Pyramidal Shapley-Taylor learning framework. Figure 1, paper page 3.",
+    "imageSource": "https://arxiv.org/pdf/2601.21904",
+    "summary": "Learning fine-grained motion-language correspondence, from individual body joints to temporal segments and whole sequences, through pyramidal Shapley-Taylor interactions.",
+    "topic": "motion",
+    "bibtex": "@misc{chen2026beyond,\n  title={Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning},\n  author={Chen, Hanmo and Lyu, Guangtao and Xu, Chenghao and Yan, Jiexi and Yang, Xu and Deng, Cheng},\n  year={2026},\n  eprint={2601.21904},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2601.21904}\n}",
+    "sources": [
+      "https://arxiv.org/abs/2601.21904",
+      "https://icml.cc/Downloads/2026",
+      "https://icml.cc/virtual/2026/poster/63996",
+      "https://github.com/CHMimilanlan/CHMimilanlan.github.io/blob/master/_pages/about.md"
+    ],
+    "verificationNote": "ICML acceptance and all six authors verified against the official ICML poster page. Spotlight is stated on the supplied personal homepage; the poster detail page labels the session Poster and does not separately expose the Spotlight tier. No independent project page or public code repository was verified.",
+    "topicLabel": "Motion & Language",
+    "keywords": [
+      "Motion-Language Retrieval",
+      "Fine-Grained Alignment",
+      "Shapley-Taylor Interactions"
+    ],
+    "rankings": [
+      {
+        "type": "ccf",
+        "label": "CCF-A",
+        "source": "https://www.ccf.org.cn/Academic_Evaluation/AI/",
+        "note": "CCF A-class conference: International Conference on Machine Learning (Artificial Intelligence)",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "pafu-kv",
+    "title": "Past- and Future-Informed KV Cache Policy with Salience Estimation in Autoregressive Video Diffusion",
+    "authors": [
+      "Hanmo Chen",
+      "Chenghao Xu",
+      "Xu Yang",
+      "Xuan Chen",
+      "Cheng Deng"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "distinction": null,
+    "publicationType": "preprint",
+    "paper": "https://arxiv.org/abs/2601.21896",
+    "pdf": "https://arxiv.org/pdf/2601.21896",
+    "project": null,
+    "code": null,
+    "image": "assets/papers/pafu-kv-overview.webp",
+    "imageCaption": "Past- and future-informed salience for efficient video generation. Figure 1, paper page 1.",
+    "imageSource": "https://arxiv.org/html/2601.21896v3/teaser.png",
+    "summary": "Learning which tokens to retain with past- and future-informed salience estimates for more efficient, temporally consistent autoregressive video generation.",
+    "topic": "video",
+    "bibtex": "@misc{chen2026pafu,\n  title={Past- and Future-Informed KV Cache Policy with Salience Estimation in Autoregressive Video Diffusion},\n  author={Chen, Hanmo and Xu, Chenghao and Yang, Xu and Chen, Xuan and Deng, Cheng},\n  year={2026},\n  eprint={2601.21896},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2601.21896}\n}",
+    "sources": [
+      "https://arxiv.org/abs/2601.21896",
+      "https://arxiv.org/html/2601.21896v3"
+    ],
+    "verificationNote": "Title, author list, year and preprint status verified against arXiv. The paper states code will be released upon acceptance. No public project page or code repository was verified. Figure acquired directly from the official arXiv HTML rendering.",
+    "topicLabel": "Video Generation",
+    "keywords": [
+      "Autoregressive Video",
+      "KV Cache",
+      "Salience Estimation"
+    ]
+  },
+  {
+    "id": "viper",
+    "title": "VIPER: Visual In-Context Physics Reasoning for Physically Plausible Video Generation",
+    "authors": [
+      "Tianxiao Chen",
+      "Hanmo Chen",
+      "Huajin Chen",
+      "Bo Li",
+      "Qi Ye",
+      "Peng-Tao Jiang"
+    ],
+    "authorPosition": 2,
+    "authorCount": 6,
+    "equalContributionAuthors": [],
+    "year": 2026,
+    "publishedDate": "2026-07-26",
+    "venue": "arXiv preprint",
+    "publicationStatus": "Technical report",
+    "distinction": null,
+    "publicationType": "preprint",
+    "paper": "https://arxiv.org/abs/2607.23472",
+    "pdf": "https://arxiv.org/pdf/2607.23472",
+    "doi": "https://doi.org/10.48550/arXiv.2607.23472",
+    "project": null,
+    "code": null,
+    "image": "assets/papers/viper-overview.webp",
+    "imageCaption": "Reference video as a visual demonstration of physical behavior. Figure 1, arXiv HTML rendering.",
+    "imageSource": "https://arxiv.org/html/2607.23472v1/teaser.png",
+    "summary": "Transferring reference-video physical behavior to new scenes through visual in-context reasoning, MLLM-derived physics conditioning and hierarchical image-to-video training.",
+    "topic": "video",
+    "keywords": [
+      "Physics Reasoning",
+      "In-Context Learning",
+      "Image-to-Video"
+    ],
+    "bibtex": "@misc{chen2026viper,\n  title={VIPER: Visual In-Context Physics Reasoning for Physically Plausible Video Generation},\n  author={Chen, Tianxiao and Chen, Hanmo and Chen, Huajin and Li, Bo and Ye, Qi and Jiang, Peng-Tao},\n  year={2026},\n  eprint={2607.23472},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2607.23472}\n}",
+    "sources": [
+      "https://arxiv.org/abs/2607.23472",
+      "https://arxiv.org/html/2607.23472v1"
+    ],
+    "verificationNote": "Exact title, all six authors, Hanmo Chen's second-author position and 26 July 2026 submission are verified against arXiv. The arXiv record describes the work as a tech report; no conference or journal acceptance is inferred. No official project or code URL was verified. Third-party VIPER/VIPRA reproductions are not treated as official implementations. Figure 1 was downloaded directly from the original arXiv HTML image and resized without altering its content. Keywords derive from the title, abstract and Method sections 4.1-4.3."
+  },
+  {
+    "id": "earnet",
+    "title": "Multipath and noise resilient direction of arrival method for low-cost mechanical arm calibration",
+    "authors": [
+      "Hanmo Chen",
+      "Qianwei Zhou",
+      "Haigen Hu",
+      "Baoqing Li"
+    ],
+    "year": 2025,
+    "venue": "Computers & Electrical Engineering",
+    "volume": "123",
+    "articleNumber": "110075",
+    "distinction": null,
+    "publicationType": "journal",
+    "paper": "https://doi.org/10.1016/j.compeleceng.2025.110075",
+    "pdf": null,
+    "project": null,
+    "code": "https://github.com/CHMimilanlan/EaRNet_DOA",
+    "image": "assets/papers/earnet-overview.webp",
+    "imageCaption": "Ultrasonic sensing and EaRNet for robotic-arm calibration. Figure 1, publisher's original figure.",
+    "imageSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0045790625000187-gr1_lrg.jpg",
+    "additionalImages": [
+      {
+        "src": "assets/papers/earnet-architecture.webp",
+        "caption": "Figure 4. EaRNet architecture.",
+        "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0045790625000187-gr4_lrg.jpg"
+      },
+      {
+        "src": "assets/papers/earnet-framework.webp",
+        "caption": "Figure 3. Method framework.",
+        "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0045790625000187-gr3_lrg.jpg"
+      }
+    ],
+    "summary": "Combining ultrasonic array sensing, neural signal reconstruction and direction-of-arrival estimation for low-cost robotic-arm calibration in noise and multipath environments.",
+    "topic": "robotics",
+    "bibtex": "@article{chen2025earnet,\n  title={Multipath and noise resilient direction of arrival method for low-cost mechanical arm calibration},\n  author={Chen, Hanmo and Zhou, Qianwei and Hu, Haigen and Li, Baoqing},\n  journal={Computers and Electrical Engineering},\n  volume={123},\n  pages={110075},\n  year={2025},\n  doi={10.1016/j.compeleceng.2025.110075},\n  url={https://doi.org/10.1016/j.compeleceng.2025.110075}\n}",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0045790625000187",
+      "https://api.crossref.org/works/10.1016%2Fj.compeleceng.2025.110075",
+      "https://github.com/CHMimilanlan/EaRNet_DOA"
+    ],
+    "verificationNote": "Title, authors, April 2025 publication, volume and article number verified with the publisher/Crossref record. Corrected Qianwei Zho on the supplied homepage to Qianwei Zhou. Figures downloaded from the publisher's original high-resolution figure assets.",
+    "topicLabel": "Robotics & Sensing",
+    "keywords": [
+      "Robotic Calibration",
+      "Direction of Arrival",
+      "Ultrasonic Sensing"
+    ],
+    "rankings": [
+      {
+        "type": "jcr",
+        "label": "JCR Q1",
+        "source": "https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=6167",
+        "note": "2024 JCR: Engineering, Electrical & Electronic — Q1; verified via Wuhan University Library",
+        "dataYear": 2024,
+        "category": "Engineering, Electrical & Electronic",
+        "verifiedOn": "2026-12-06"
+      }
+    ]
+  }
+]

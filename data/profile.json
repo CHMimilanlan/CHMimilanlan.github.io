@@ -1,0 +1,138 @@
+{
+  "name": "Hanmo Chen",
+  "nameChinese": "陈翰墨",
+  "email": "hmc@stu.xidian.edu.cn",
+  "scholar": "https://scholar.google.com/citations?user=ILchZZIAAAAJ&hl=zh-CN",
+  "github": "https://github.com/CHMimilanlan",
+  "portrait": "assets/images/portraits/personal-02.webp",
+  "education": [
+    {
+      "date": "2024 — 2027",
+      "note": "Expected Jun. 2027",
+      "title": "Xidian University",
+      "subtitle": "Master’s student · Hangzhou Institute",
+      "description": "Advised by Prof. Cheng Deng. Research in audio-visual generation, multimodal understanding, and human motion.",
+      "type": "Education",
+      "tags": [
+        "Generative AI",
+        "Multimodal learning"
+      ],
+      "logo": "assets/brands/xidian.png",
+      "logoAlt": "Xidian University emblem",
+      "logoSource": "https://xcb.xidian.edu.cn/system/_content/download.jsp?owner=1238761813&urltype=news.DownloadAttachUrl&wbfileid=631EE5D8F03E36FD8F94468CB9AB701F",
+      "organizationUrl": "https://www.xidian.edu.cn/",
+      "logoVariant": "emblem",
+      "id": "xidian"
+    },
+    {
+      "date": "2020 — 2024",
+      "note": "Sep. 2020 — Jun. 2024",
+      "title": "Zhejiang University of Technology",
+      "subtitle": "Undergraduate · Computer Science and Technology",
+      "description": "College of Computer Science and Technology and Jianxing Honors College. Outstanding Graduate of Zhejiang University of Technology.",
+      "type": "Education",
+      "tags": [
+        "Computer science",
+        "Jianxing Honors College"
+      ],
+      "logo": "assets/brands/zjut.png",
+      "logoAlt": "Zhejiang University of Technology emblem",
+      "logoSource": "https://info.zjut.edu.cn/UploadFile/2025/3/17/20232024jxzlbg.pdf",
+      "organizationUrl": "https://www.zjut.edu.cn/",
+      "logoVariant": "emblem",
+      "id": "zjut"
+    }
+  ],
+  "experience": [
+    {
+      "date": "Apr. 2026 — Oct. 2026",
+      "note": "Mentor: Peng-Tao Jiang",
+      "title": "vivo",
+      "subtitle": "Imaging Algorithm Intern",
+      "description": "Research on joint video and stereo audio generation.",
+      "type": "Internship",
+      "tags": [
+        "Stereo audio",
+        "Joint video-audio generation"
+      ],
+      "logo": "assets/brands/vivo.svg",
+      "logoAlt": "vivo logo",
+      "logoSource": "https://github.com/simple-icons/simple-icons/blob/develop/icons/vivo.svg",
+      "organizationUrl": "https://www.vivo.com/",
+      "logoVariant": "wordmark",
+      "id": "vivo"
+    },
+    {
+      "date": "2023 — Present",
+      "note": "Since Nov. 2023",
+      "title": "Hengxinyan Optoelectronics",
+      "subtitle": "Co-founder & Imaging Algorithm Engineer",
+      "description": "Developing astronomical imaging algorithms, from dynamic-range stretching and star detection to deep-sky registration and stacking. These methods are integrated into the company’s imaging devices and software.",
+      "type": "Industry",
+      "tags": [
+        "Computational imaging",
+        "Astronomy"
+      ],
+      "url": "https://hxyoptics.tech",
+      "linkLabel": "Company website",
+      "logoText": "HXY",
+      "logoStatus": "user-requested-placeholder",
+      "logoNote": "Company-name placeholder selected by the user. A subsequently located recruiting-page mark remains available in assets/brands/hengxinyan.png for a future replacement.",
+      "id": "hengxinyan"
+    },
+    {
+      "date": "2023 — 2024",
+      "note": "Nov. 2023 — Apr. 2024",
+      "title": "Xihu Xinchen Technology",
+      "subtitle": "NLP Algorithm Engineer Intern",
+      "description": "An industry internship in natural language processing and algorithm engineering.",
+      "type": "Internship",
+      "tags": [
+        "Natural language processing",
+        "Algorithm engineering"
+      ],
+      "logo": "assets/brands/xinchen.png",
+      "logoAlt": "Xihu Xinchen official logo",
+      "logoSource": "https://www.xinchenai.com/assets/logo_blue-055ee743.png",
+      "organizationUrl": "https://www.xinchenai.com/",
+      "logoVariant": "wordmark",
+      "id": "xinchen"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2025",
+      "title": "National Scholarship for Graduate Students",
+      "translation": "2025年硕士研究生国家奖学金",
+      "id": "national-scholarship-2025"
+    },
+    {
+      "year": "2024",
+      "title": "Outstanding Graduate, ZJUT",
+      "translation": "2024年浙江工业大学优秀毕业生",
+      "id": "outstanding-graduate-2024"
+    },
+    {
+      "year": "2023",
+      "title": "First Prize · China Big Data Challenge",
+      "translation": "2023年中国大数据挑战赛一等奖",
+      "id": "big-data-2023"
+    },
+    {
+      "year": "2022",
+      "title": "National Second Prize · China Robot Competition, 3D Recognition",
+      "translation": "2022年RoboCup中国机器人大赛3D识别赛道国家二等奖",
+      "id": "robocup-2022"
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Diffusion models",
+    "Transformers",
+    "Distributed training",
+    "Linux",
+    "Shell",
+    "Git"
+  ]
+}

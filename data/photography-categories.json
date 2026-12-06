@@ -1,0 +1,8 @@
+[
+  { "id": "Nature", "label": "Landscapes", "labelZh": "自然风景" },
+  { "id": "Cities", "label": "Cities & Architecture", "labelZh": "城市建筑" },
+  { "id": "Night", "label": "Night & Twilight", "labelZh": "夜景暮色" },
+  { "id": "Wildlife", "label": "Wildlife", "labelZh": "动物" },
+  { "id": "Details", "label": "Light & Details", "labelZh": "光影细节" },
+  { "id": "Everyday", "label": "People & Moments", "labelZh": "人物与日常" }
+]

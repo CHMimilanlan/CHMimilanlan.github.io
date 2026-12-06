@@ -1,0 +1,32 @@
+[
+  {
+    "id": "personal-02",
+    "src": "assets/images/portraits/personal-02.webp",
+    "thumbnail": "assets/images/portraits/personal-02-thumb.webp",
+    "label": "Mountain light",
+    "alt": "Hanmo Chen in a snowy mountain landscape",
+    "width": 1400,
+    "height": 787,
+    "position": "35% 50%"
+  },
+  {
+    "id": "personal-05",
+    "src": "assets/images/portraits/personal-05.webp",
+    "thumbnail": "assets/images/portraits/personal-05-thumb.webp",
+    "label": "Everyday",
+    "alt": "Hanmo Chen beside a terracotta wall",
+    "width": 1050,
+    "height": 1400,
+    "position": "50% 50%"
+  },
+  {
+    "id": "personal-01",
+    "src": "assets/images/portraits/personal-01.webp",
+    "thumbnail": "assets/images/portraits/personal-01-thumb.webp",
+    "label": "Outdoors",
+    "alt": "Hanmo Chen outdoors beside a stone wall",
+    "width": 1400,
+    "height": 933,
+    "position": "50% 50%"
+  }
+]

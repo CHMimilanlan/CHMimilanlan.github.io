@@ -1,0 +1,211 @@
+[
+  {
+    "id": "vivo-internship",
+    "date": "2026-04",
+    "dateLabel": "Apr. 2026",
+    "category": "Experience",
+    "parts": [
+      {
+        "text": "I joined ",
+        "strong": false
+      },
+      {
+        "text": "vivo",
+        "href": "#experience-vivo"
+      },
+      {
+        "text": " as an Imaging Algorithm Intern (Apr.–Oct. 2026), mentored by "
+      },
+      {
+        "text": "Peng-Tao Jiang",
+        "strong": true
+      },
+      {
+        "text": ", working on joint video and stereo audio generation."
+      }
+    ],
+    "target": "#experience-vivo",
+    "jumpLabel": "View vivo experience"
+  },
+  {
+    "id": "icml-2026-spotlight",
+    "date": "2026",
+    "dateLabel": "2026",
+    "category": "Publication",
+    "parts": [
+      {
+        "text": "Our paper "
+      },
+      {
+        "text": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+        "href": "#paper-pst"
+      },
+      {
+        "text": " was accepted as an "
+      },
+      {
+        "text": "ICML 2026 Spotlight",
+        "strong": true
+      },
+      {
+        "text": " paper (CCF-A)."
+      }
+    ],
+    "target": "#paper-pst",
+    "jumpLabel": "View ICML 2026 paper"
+  },
+  {
+    "id": "earnet-journal",
+    "date": "2025-04",
+    "dateLabel": "Apr. 2025",
+    "category": "Publication",
+    "parts": [
+      {
+        "text": "Our paper "
+      },
+      {
+        "text": "Multipath and noise resilient direction of arrival method for low-cost mechanical arm calibration",
+        "href": "#paper-earnet"
+      },
+      {
+        "text": " was published in "
+      },
+      {
+        "text": "Computers & Electrical Engineering",
+        "strong": true
+      },
+      {
+        "text": "."
+      }
+    ],
+    "target": "#paper-earnet",
+    "jumpLabel": "View robotic calibration paper"
+  },
+  {
+    "id": "acm-mm-2025",
+    "date": "2025",
+    "dateLabel": "2025",
+    "category": "Publication",
+    "parts": [
+      {
+        "text": "Our paper "
+      },
+      {
+        "text": "AStF: Motion Style Transfer via Adaptive Statistics Fusor",
+        "href": "#paper-astf"
+      },
+      {
+        "text": " was accepted by "
+      },
+      {
+        "text": "ACM Multimedia 2025",
+        "strong": true
+      },
+      {
+        "text": " (CCF-A)."
+      }
+    ],
+    "target": "#paper-astf",
+    "jumpLabel": "View ACM Multimedia 2025 paper"
+  },
+  {
+    "id": "national-scholarship-2025",
+    "date": "2025",
+    "dateLabel": "2025",
+    "category": "Award",
+    "parts": [
+      {
+        "text": "I received the "
+      },
+      {
+        "text": "National Scholarship for Graduate Students",
+        "strong": true
+      },
+      {
+        "text": "（2025年硕士研究生国家奖学金）."
+      }
+    ],
+    "target": "#award-national-scholarship-2025",
+    "jumpLabel": "View National Scholarship award"
+  },
+  {
+    "id": "xidian-masters",
+    "date": "2024-09",
+    "dateLabel": "Sep. 2024",
+    "category": "Education",
+    "parts": [
+      {
+        "text": "I began my master’s studies at the Hangzhou Institute of "
+      },
+      {
+        "text": "Xidian University",
+        "href": "#education-xidian"
+      },
+      {
+        "text": ", advised by Prof. Cheng Deng."
+      }
+    ],
+    "target": "#education-xidian",
+    "jumpLabel": "View Xidian education"
+  },
+  {
+    "id": "zjut-graduation",
+    "date": "2024-06",
+    "dateLabel": "Jun. 2024",
+    "category": "Education",
+    "parts": [
+      {
+        "text": "I graduated from "
+      },
+      {
+        "text": "Zhejiang University of Technology",
+        "href": "#education-zjut"
+      },
+      {
+        "text": " in Computer Science and Technology, also studying at Jianxing Honors College."
+      }
+    ],
+    "target": "#education-zjut",
+    "jumpLabel": "View ZJUT education"
+  },
+  {
+    "id": "hengxinyan-start",
+    "date": "2023-11",
+    "dateLabel": "Nov. 2023",
+    "category": "Experience",
+    "parts": [
+      {
+        "text": "I began my role as Co-founder & Imaging Algorithm Engineer at "
+      },
+      {
+        "text": "Hengxinyan Optoelectronics",
+        "href": "#experience-hengxinyan"
+      },
+      {
+        "text": ", developing astronomical image enhancement, star detection, registration, and deep-sky stacking algorithms."
+      }
+    ],
+    "target": "#experience-hengxinyan",
+    "jumpLabel": "View Hengxinyan experience"
+  },
+  {
+    "id": "xinchen-internship",
+    "date": "2023-11",
+    "dateLabel": "Nov. 2023",
+    "category": "Experience",
+    "parts": [
+      {
+        "text": "I joined "
+      },
+      {
+        "text": "Xihu Xinchen Technology",
+        "href": "#experience-xinchen"
+      },
+      {
+        "text": " as an NLP Algorithm Engineer Intern (Nov. 2023–Apr. 2024)."
+      }
+    ],
+    "target": "#experience-xinchen",
+    "jumpLabel": "View Xihu Xinchen experience"
+  }
+]
