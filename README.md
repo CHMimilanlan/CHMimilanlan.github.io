@@ -73,7 +73,7 @@ python scripts/import-photos.py "D:\Photography" --category Nature
 
 ## 部署到 GitHub Pages
 
-已包含 `.github/workflows/pages.yml`，支持 `main` 和 `master` 分支。每次运行及重试使用独立的发布包名称，避免同名发布包影响部署。
+已包含 `.github/workflows/pages.yml`，支持 `main` 和 `master` 分支。每次运行及重跑使用独立的发布包名称，避免同名发布包影响部署。发布步骤失败时会等待 20 秒，使用同一个发布包重试一次；重试仍失败时工作流会明确报错。
 
 1. 把本项目的源文件放入你的 GitHub 仓库根目录，保留 `.github/` 等隐藏文件。不要上传 `research/`、`qa/` 或本地简历；它们已在 `.gitignore` 中排除。
 2. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
