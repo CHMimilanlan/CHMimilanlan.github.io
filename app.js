@@ -5,9 +5,11 @@
   const isLocal = ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname);
   const state = window.SITE_DATA || { publications: [], profile: {}, photographs: [] };
   let toastTimer;
-  function toast(message) {
+  function toast(message, { english = false } = {}) {
     const el = $('#toast');
     if (!el) return;
+    if (english) { el.lang = 'en'; el.setAttribute('translate', 'no'); }
+    else { el.removeAttribute('lang'); el.removeAttribute('translate'); }
     el.textContent = message;
     el.classList.add('is-visible');
     clearTimeout(toastTimer);
@@ -140,7 +142,7 @@
     $('#citation-code').textContent = currentCitation;
     openDialog($('#citation-dialog'));
   }));
-  $('#copy-citation')?.addEventListener('click', async () => toast(await copy(currentCitation) ? 'BibTeX copied.' : 'Select the citation text to copy it.'));
+  $('#copy-citation')?.addEventListener('click', async () => toast(await copy(currentCitation) ? 'BibTeX copied.' : 'Select the citation text to copy it.', { english: true }));
 
   const portraits = state.portraits || [];
   const portraitImage = $('#portrait-image');
