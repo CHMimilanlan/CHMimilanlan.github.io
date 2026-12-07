@@ -6,7 +6,7 @@ import { build, root, dist } from './build.mjs';
 const { profile, publications, photographs, news, portraits, photographyCategories } = await build({ quiet: true });
 const failures = [];
 const assert = (condition, message) => { if (!condition) failures.push(message); };
-for (const script of ['app.js', 'gallery.js', 'theme.js', 'data/content.js']) {
+for (const script of ['app.js', 'gallery.js', 'theme.js', 'i18n.js', 'data/content.js', 'data/translations.js']) {
   try { new vm.Script(await readFile(path.join(dist, script), 'utf8'), { filename: script }); }
   catch (error) { failures.push(`${script}: ${error.message}`); }
 }
@@ -16,6 +16,8 @@ for (const name of ['index.html', 'photography.html']) {
   assert(new Set(ids).size === ids.length, `Duplicate IDs in ${name}`);
   assert(html.includes('name="viewport"'), `Missing responsive viewport: ${name}`);
   assert(html.includes('class="skip-link"'), `Missing skip link: ${name}`);
+  assert((html.match(/id="language-toggle"/g) || []).length === 1, `Missing or duplicate language switch: ${name}`);
+  assert(html.includes('src="i18n.js"') && html.includes('href="i18n.css"'), `Missing language resources: ${name}`);
   assert(!/<(?:details|summary)\b/i.test(html), `Collapsed content is no longer supported: ${name}`);
   assert(!/<!-- (NEWS|PUBLICATIONS|EDUCATION|EXPERIENCE|AWARDS|SKILLS|PHOTO_[A-Z_]+) -->/.test(html), `Unrendered content in ${name}`);
   for (const match of html.matchAll(/(?:href|src)="([^"#]*)"/g)) {

@@ -39,7 +39,7 @@ function queueRebuild() {
 }
 // Watch source trees explicitly: generated output and private working files must
 // never trigger another build. In-place dev copies also keep open pages available.
-const sourceFiles = new Set(['index.html', 'photography.html', 'styles.css', 'reading.css', 'theme.js', 'app.js', 'gallery.js']);
+const sourceFiles = new Set(['index.html', 'photography.html', 'styles.css', 'reading.css', 'i18n.css', 'theme.js', 'app.js', 'gallery.js', 'i18n.js']);
 const watchers = [
   watch(root, (event, filename) => { if (sourceFiles.has(String(filename))) queueRebuild(); }),
   watch(path.join(root, 'data'), { recursive: true }, queueRebuild),

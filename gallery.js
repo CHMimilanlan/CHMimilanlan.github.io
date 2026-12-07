@@ -47,7 +47,7 @@
     if (all.some(photo => !categories.some(category => category.id === photo.category))) choices.push({ id: 'Unsorted', label: 'Unsorted', labelZh: '未分类' });
     const filters = $('#gallery-filters');
     const current = [...filters.querySelectorAll('[data-photo-filter]')].map(button => button.dataset.photoFilter);
-    if (choices.map(category => category.id).join('|') !== current.join('|')) filters.innerHTML = choices.map(category => `<button class="filter-button" data-photo-filter="${escape(category.id)}" type="button" aria-pressed="false" title="${escape(category.labelZh)}"><span>${escape(category.label)}</span><span class="filter-count"></span></button>`).join('');
+    if (choices.map(category => category.id).join('|') !== current.join('|')) filters.innerHTML = choices.map(category => `<button class="filter-button" data-photo-filter="${escape(category.id)}" type="button" aria-pressed="false" title="${escape(category.label)}"><span>${escape(category.label)}</span><span class="filter-count"></span></button>`).join('');
     filters.querySelectorAll('[data-photo-filter]').forEach(button => {
       const category = button.dataset.photoFilter;
       const count = category === 'All' ? all.length : all.filter(photo => photo.category === category).length;

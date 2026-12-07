@@ -1,0 +1,757 @@
+{
+  "strings": {
+    "Hanmo Chen, a researcher at Xidian University exploring audio-visual generation, human motion, efficient video diffusion, and computational imaging.": "陈翰墨，西安电子科技大学研究者，关注音视频生成、人体动作、高效视频扩散与计算成像。",
+    "Hanmo Chen · Light, motion & intelligence": "陈翰墨 · 光、动作与智能",
+    "Research, selected publications, and a personal collection of observations.": "研究、代表论文，以及我的个人影像记录。",
+    "Hanmo Chen · Personal Observatory": "陈翰墨 · 个人观察站",
+    "Skip to content": "跳转到正文",
+    "Hanmo Chen home": "陈翰墨的个人主页",
+    "Main navigation": "主导航",
+    "About": "关于我",
+    "News": "最新动态",
+    "Publications": "学术论文",
+    "Experience": "经历",
+    "Photography": "摄影",
+    "Let’s talk": "联系我",
+    "Switch to dark theme": "切换为深色主题",
+    "Open navigation": "打开导航",
+    "Mobile navigation": "移动端导航",
+    "About Me": "关于我",
+    "Education & Experience": "教育与经历",
+    "Get in touch": "联系我",
+    "ABOUT ME / MULTIMODAL AI": "关于我 / 多模态人工智能",
+    "My work connects": "我的研究连接",
+    "video, sound & motion.": "视频、声音与动作。",
+    "Xidian University": "西安电子科技大学",
+    "Prof. Cheng Deng": "Cheng Deng 教授",
+    "Research focus": "研究方向",
+    "Joint video–audio generation": "音视频联合生成",
+    "Multimodal understanding & generation": "多模态理解与生成",
+    "Human motion modeling": "人体动作建模",
+    "EXPLORING NEXT": "正在探索",
+    "World models & embodied intelligence": "世界模型与具身智能",
+    "I study spatially aligned stereo audio, motion–language correspondence, and efficient video diffusion. I’m also beginning to explore world models and embodied intelligence as a new research direction.": "我研究空间对齐的立体声音频、动作与语言的对应关系，以及高效视频扩散。目前也在开始探索世界模型与具身智能这一新的研究方向。",
+    "Alongside research, I develop astronomical imaging algorithms for image enhancement, star detection, registration, and deep-sky stacking.": "在科研之外，我还开发天文成像算法，涉及图像增强、星点检测、图像配准和深空图像叠加。",
+    "Explore selected work": "浏览代表成果",
+    "Google Scholar": "Google 学术",
+    "Email": "电子邮箱",
+    "Personal photographs": "个人照片",
+    "THE PERSON BEHIND THE WORK": "研究之外的我",
+    "Click photo to show the next image": "点击照片切换到下一张",
+    "Hanmo Chen in a snowy mountain landscape": "陈翰墨在雪山景色中",
+    "Click to switch": "点击切换",
+    "Choose a personal photo": "选择个人照片",
+    "Show previous personal photo": "显示上一张个人照片",
+    "Previous": "上一张",
+    "Mountain light": "雪山光影",
+    "Show next personal photo": "显示下一张个人照片",
+    "Next": "下一张",
+    "A little curiosity goes a long way.": "一点好奇心，带来更远的视野。",
+    "Researcher. Builder. Observer.": "研究者。创造者。观察者。",
+    "Based in Hangzhou, China": "中国 · 杭州",
+    "Explore this page": "浏览本页",
+    "Research": "研究",
+    "Four connected directions": "四个相互关联的方向",
+    "Recent updates & milestones": "近期动态与成长记录",
+    "Start with selected work": "从代表成果开始",
+    "Education & industry": "学术积累与行业实践",
+    "WHAT I WORK ON": "我关注的方向",
+    "interests.": "方向",
+    "Understanding and generating": "理解并生成",
+    "coherent worlds across modalities.": "跨模态一致的世界。",
+    "VIDEO + AUDIO": "视频 + 音频",
+    "Stereo audio and video with consistent source positions and synchronized motion.": "生成具有一致声源位置、动作同步的立体声音频与视频。",
+    "ACROSS MODALITIES": "跨越模态",
+    "Motion–language alignment, physically plausible video, and efficient video diffusion.": "研究动作与语言对齐、符合物理规律的视频，以及高效视频扩散。",
+    "HUMAN MOTION": "人体动作",
+    "Motion capture, generation, and style transfer that preserve action content.": "在保留动作内容的同时，实现动作捕捉、生成与风格迁移。",
+    "New research direction": "新的研究方向",
+    "I’m beginning to explore this direction, building on multimodal generation and human motion.": "基于多模态生成与人体动作研究的积累，我正在开始探索这一方向。",
+    "RECENT UPDATES": "近期动态",
+    "News &": "动态与",
+    "milestones.": "成长记录",
+    "Research, education,": "研究、学习，",
+    "and professional milestones.": "以及职业经历中的重要时刻。",
+    "View vivo experience": "查看 vivo 实习经历",
+    "View details": "查看详情",
+    "Publication": "论文发表",
+    "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning": "超越全局对齐：基于金字塔 Shapley–Taylor 学习的细粒度动作–语言检索",
+    "Beyond Global Alignment": "超越全局对齐",
+    "View ICML 2026 paper": "查看 ICML 2026 论文",
+    "Multipath and noise resilient direction of arrival method for low-cost mechanical arm calibration": "面向低成本机械臂标定的抗多径与噪声到达方向估计方法",
+    "Multipath-resilient robotic-arm calibration": "抗多径机械臂标定",
+    "View robotic calibration paper": "查看机械臂标定论文",
+    "AStF: Motion Style Transfer via Adaptive Statistics Fusor": "AStF：基于自适应统计量融合器的动作风格迁移",
+    "View ACM Multimedia 2025 paper": "查看 ACM Multimedia 2025 论文",
+    "Award": "荣誉",
+    "National Scholarship for Graduate Students": "硕士研究生国家奖学金",
+    "View National Scholarship award": "查看国家奖学金",
+    "Education": "教育",
+    "View Xidian education": "查看西安电子科技大学教育经历",
+    "Zhejiang University of Technology": "浙江工业大学",
+    "View ZJUT education": "查看浙江工业大学教育经历",
+    "Hengxinyan Optoelectronics": "恒新研光电",
+    "View Hengxinyan experience": "查看恒新研工作经历",
+    "Xihu Xinchen Technology": "西湖心辰",
+    "View Xihu Xinchen experience": "查看西湖心辰实习经历",
+    "TWO RESEARCH HIGHLIGHTS": "精选研究成果",
+    "Selected": "代表",
+    "publications.": "论文",
+    "Filter publications": "筛选论文",
+    "All topics": "全部方向",
+    "Human motion": "人体动作",
+    "Video generation": "视频生成",
+    "Audio & vision": "音频与视觉",
+    "Robotics & sensing": "机器人与感知",
+    "Pyramidal Shapley-Taylor learning framework. Figure 1, paper page 3.": "金字塔 Shapley–Taylor 学习框架。原论文第 3 页图 1。",
+    "CCF A-class conference: International Conference on Machine Learning (Artificial Intelligence)": "CCF A 类会议：国际机器学习大会（人工智能领域）",
+    "CCF-A: CCF A-class conference: International Conference on Machine Learning (Artificial Intelligence). View classification source": "CCF-A：国际机器学习大会为人工智能领域 CCF A 类会议。查看分类依据",
+    "Learning fine-grained motion-language correspondence, from individual body joints to temporal segments and whole sequences, through pyramidal Shapley-Taylor interactions.": "通过金字塔 Shapley–Taylor 交互，学习从单个身体关节、时间片段到完整序列的细粒度动作与语言对应关系。",
+    "Paper keywords": "论文关键词",
+    "Keywords": "关键词",
+    "Motion-Language Retrieval": "动作–语言检索",
+    "Fine-Grained Alignment": "细粒度对齐",
+    "Shapley-Taylor Interactions": "Shapley–Taylor 交互",
+    "Paper": "论文",
+    "Conference page": "会议页面",
+    "StereoBind aligns visible motion with the evolving location of generated stereo audio. Figure 1, official project page.": "StereoBind 将可见动作与生成立体声音频的动态声源位置对齐。官方项目主页图 1。",
+    "arXiv preprint": "arXiv 预印本",
+    "Hear the World in Stereo: Learning Dynamic Spatial Correspondence for Immersive Joint Video-Audio Generation": "以立体声聆听世界：面向沉浸式音视频联合生成的动态空间对应学习",
+    "* Equal contribution": "* 共同第一作者",
+    "Binding visual source trajectories to stereo sound generation through motion-conditioned audiovisual representations, absolute track encoding and relative spatial attention.": "通过动作条件化的音视频表征、绝对轨迹编码和相对空间注意力，将视觉声源轨迹与立体声生成关联起来。",
+    "Stereo Audio": "立体声音频",
+    "Spatial Correspondence": "空间对应关系",
+    "Video-Audio Generation": "音视频生成",
+    "Project page": "项目主页",
+    "Code": "代码",
+    "Further publications": "更多论文",
+    "Motion style transfer with Adaptive Statistics Fusor. Figure 1, paper page 1.": "基于自适应统计量融合器的动作风格迁移。原论文第 1 页图 1。",
+    "CCF A-class conference: ACM International Conference on Multimedia (Computer Graphics and Multimedia)": "CCF A 类会议：ACM 国际多媒体会议（计算机图形学与多媒体领域）",
+    "CCF-A: CCF A-class conference: ACM International Conference on Multimedia (Computer Graphics and Multimedia). View classification source": "CCF-A：ACM 国际多媒体会议为计算机图形学与多媒体领域 CCF A 类会议。查看分类依据",
+    "Transferring motion style while preserving action content, using higher-order motion statistics, disentanglement and adaptive multi-statistics attention.": "利用高阶动作统计量、解耦和自适应多统计量注意力，在保留动作内容的同时迁移动作风格。",
+    "Motion Style Transfer": "动作风格迁移",
+    "Higher-Order Statistics": "高阶统计量",
+    "Temporal Consistency": "时间一致性",
+    "Results gallery": "结果展示",
+    "Past- and future-informed salience for efficient video generation. Figure 1, paper page 1.": "结合历史与未来信息的显著性估计，实现高效视频生成。原论文第 1 页图 1。",
+    "Past- and Future-Informed KV Cache Policy with Salience Estimation in Autoregressive Video Diffusion": "自回归视频扩散中结合历史与未来信息的显著性感知 KV 缓存策略",
+    "Learning which tokens to retain with past- and future-informed salience estimates for more efficient, temporally consistent autoregressive video generation.": "利用结合历史与未来信息的显著性估计，学习保留哪些词元，实现更高效、时间一致的自回归视频生成。",
+    "Autoregressive Video": "自回归视频",
+    "KV Cache": "KV 缓存",
+    "Salience Estimation": "显著性估计",
+    "Reference video as a visual demonstration of physical behavior. Figure 1, arXiv HTML rendering.": "以参考视频展示物理行为。arXiv HTML 原文图 1。",
+    "VIPER: Visual In-Context Physics Reasoning for Physically Plausible Video Generation": "VIPER：通过视觉上下文物理推理生成物理合理的视频",
+    "Transferring reference-video physical behavior to new scenes through visual in-context reasoning, MLLM-derived physics conditioning and hierarchical image-to-video training.": "通过视觉上下文推理、多模态大语言模型提供的物理条件，以及分层图生视频训练，将参考视频的物理行为迁移到新场景。",
+    "Physics Reasoning": "物理推理",
+    "In-Context Learning": "上下文学习",
+    "Image-to-Video": "图像生成视频",
+    "Ultrasonic sensing and EaRNet for robotic-arm calibration. Figure 1, publisher's original figure.": "用于机械臂标定的超声感知与 EaRNet。出版社原始配图图 1。",
+    "2024 JCR: Engineering, Electrical & Electronic — Q1; verified via Wuhan University Library": "2024 年 JCR：电气与电子工程学科 Q1，依据武汉大学图书馆信息核验",
+    "JCR Q1: 2024 JCR: Engineering, Electrical & Electronic — Q1; verified via Wuhan University Library. View classification source": "JCR Q1：2024 年电气与电子工程学科 Q1，依据武汉大学图书馆信息核验。查看分类依据",
+    "Combining ultrasonic array sensing, neural signal reconstruction and direction-of-arrival estimation for low-cost robotic-arm calibration in noise and multipath environments.": "结合超声阵列感知、神经信号重建与到达方向估计，实现噪声和多径环境下的低成本机械臂标定。",
+    "Robotic Calibration": "机器人标定",
+    "Direction of Arrival": "到达方向估计",
+    "Ultrasonic Sensing": "超声感知",
+    "Full titles, authors, and research summaries are shown for every paper. Select a figure to view the original image.": "每篇论文均提供完整题名、作者和研究简介。点击配图可查看原图。",
+    "RESEARCH MEETS PRACTICE": "从研究到实践",
+    "Education &": "教育与",
+    "experience.": "经历",
+    "Academic foundations.": "学术积累。",
+    "Ideas put into practice.": "在实践中探索。",
+    "Xidian University emblem": "西安电子科技大学校徽",
+    "Master’s student · Hangzhou Institute": "硕士研究生 · 杭州研究院",
+    "Expected Jun. 2027": "预计 2027 年 6 月毕业",
+    "Advised by Prof. Cheng Deng. Research in audio-visual generation, multimodal understanding, and human motion.": "导师为 Cheng Deng 教授。研究方向包括音视频生成、多模态理解与人体动作。",
+    "Generative AI": "生成式人工智能",
+    "Multimodal learning": "多模态学习",
+    "Zhejiang University of Technology emblem": "浙江工业大学校徽",
+    "Undergraduate · Computer Science and Technology": "本科 · 计算机科学与技术",
+    "College of Computer Science and Technology and Jianxing Honors College. Outstanding Graduate of Zhejiang University of Technology.": "就读于计算机科学与技术学院及健行学院，获浙江工业大学优秀毕业生称号。",
+    "Computer science": "计算机科学",
+    "Jianxing Honors College": "健行学院",
+    "vivo logo": "vivo 标识",
+    "Imaging Algorithm Intern": "影像算法实习生",
+    "Mentor: Peng-Tao Jiang": "导师：Peng-Tao Jiang",
+    "Research on joint video and stereo audio generation.": "研究视频与立体声音频的联合生成。",
+    "Stereo audio": "立体声音频",
+    "Joint video-audio generation": "音视频联合生成",
+    "Hengxinyan Optoelectronics name placeholder": "恒新研光电公司名称标识",
+    "2023 — Present": "2023 年至今",
+    "Co-founder & Imaging Algorithm Engineer": "联合创始人兼影像算法工程师",
+    "Since Nov. 2023": "自 2023 年 11 月起",
+    "Developing astronomical imaging algorithms, from dynamic-range stretching and star detection to deep-sky registration and stacking. These methods are integrated into the company’s imaging devices and software.": "开发天文成像算法，涵盖动态范围拉伸、星点检测、深空图像配准与叠加，相关方法已集成到公司的成像设备与软件中。",
+    "Computational imaging": "计算成像",
+    "Astronomy": "天文学",
+    "Company website": "公司官网",
+    "Xihu Xinchen official logo": "西湖心辰官方标识",
+    "NLP Algorithm Engineer Intern": "自然语言处理算法实习生",
+    "An industry internship in natural language processing and algorithm engineering.": "自然语言处理与算法工程方向的行业实习。",
+    "Natural language processing": "自然语言处理",
+    "Algorithm engineering": "算法工程",
+    "MY TOOLBOX": "常用工具",
+    "Diffusion models": "扩散模型",
+    "Distributed training": "分布式训练",
+    "A FEW MILESTONES": "成长中的荣誉",
+    "Awards &": "奖项与",
+    "Recognition.": "荣誉",
+    "Outstanding Graduate, ZJUT": "浙江工业大学优秀毕业生",
+    "First Prize · China Big Data Challenge": "中国大数据挑战赛一等奖",
+    "National Second Prize · China Robot Competition, 3D Recognition": "RoboCup 中国机器人大赛 3D 识别赛道国家二等奖",
+    "ANOTHER WAY OF SEEING": "换个视角",
+    "BEYOND THE RESEARCH": "研究之外",
+    "Some things are": "有些瞬间",
+    "better": "更适合",
+    "seen.": "用影像记录。",
+    "Photography is another space for observation. A place for light, small details, and moments worth keeping.": "摄影是另一种观察的方式，用来记录光线、微小的细节，以及值得珍藏的瞬间。",
+    "Visit my photography collection": "浏览我的摄影作品集",
+    "GOOD IDEAS START WITH A CONVERSATION": "好想法，从交流开始",
+    "Let’s connect": "让想法",
+    "the": "在交流中",
+    "dots.": "相遇。",
+    "For research, collaboration, or a thoughtful hello.": "欢迎交流研究、探讨合作，或只是打声招呼。",
+    "Copy email address": "复制电子邮箱地址",
+    "Light, motion & a little curiosity.": "光、动作，以及一点好奇心。",
+    "Research figure": "研究配图",
+    "Close image": "关闭图片",
+    "Cite this work": "引用这篇论文",
+    "Close citation": "关闭引用窗口",
+    "Copy BibTeX": "复制 BibTeX",
+    "A personal collection of photographs by Hanmo Chen. Light, places, and moments worth keeping.": "陈翰墨的个人摄影作品集，记录光线、风景与值得珍藏的瞬间。",
+    "Photography · Hanmo Chen": "摄影作品 · 陈翰墨",
+    "Landscapes, cities, wildlife, and small observations by Hanmo Chen.": "陈翰墨镜头下的自然风景、城市、动物与日常观察。",
+    "HANMO CHEN · PHOTOGRAPHY": "陈翰墨 · 摄影",
+    "Another way": "换个视角",
+    "of": "看见",
+    "seeing.": "世界。",
+    "Away from models and experiments.": "在模型与实验之外。",
+    "A place for light, quiet details,": "用影像记录光线、静谧的细节，",
+    "and moments worth keeping.": "与值得珍藏的瞬间。",
+    "“Look a little longer.”": "“多看一会儿。”",
+    "Photography collection": "摄影作品集",
+    "Filter photographs": "筛选摄影作品",
+    "All photographs": "全部作品",
+    "Landscapes": "自然风景",
+    "Cities & Architecture": "城市建筑",
+    "Night & Twilight": "夜景暮色",
+    "Wildlife": "动物",
+    "Light & Details": "光影细节",
+    "People & Moments": "人物与日常",
+    "Preview your photographs": "预览我的照片",
+    "ROOM FOR A LITTLE LIGHT": "为光线留一点位置",
+    "THE FIRST FRAME IS STILL TO COME": "等待第一张作品",
+    "A collection,": "作品集，",
+    "in the making.": "正在生长。",
+    "There are no photographs here yet. This space is waiting for the places, light, and small moments I’ll choose to share.": "这里暂时还没有照片。未来会在这里分享我见过的风景、光线与微小瞬间。",
+    "The complete collection": "全部摄影作品",
+    "No photographs in this category yet.": "这个分类暂时没有照片。",
+    "Your local preview.": "你的本地预览。",
+    "Additional previews added through the local button stay in this browser. The curated collection above is included in the website project.": "通过本地按钮添加的预览只保存在当前浏览器中。上方的精选作品已包含在网站项目内。",
+    "For the ideas behind the images, there’s my research.": "影像之外，也欢迎了解我的研究。",
+    "Back to selected publications": "返回代表论文",
+    "Photograph": "摄影作品",
+    "Close photograph": "关闭照片",
+    "Edit this local preview": "编辑本地预览",
+    "Title": "标题",
+    "Location or caption": "地点或说明",
+    "Category": "分类",
+    "Unsorted": "未分类",
+    "Save details": "保存信息",
+    "Remove this local preview": "移除本地预览",
+    "Switch to light theme": "切换为浅色主题",
+    "Close navigation": "关闭导航",
+    "Please use a current browser to view this detail.": "请使用较新版本的浏览器查看详情。",
+    "Email address copied.": "电子邮箱地址已复制。",
+    "BibTeX copied.": "BibTeX 已复制。",
+    "Select the citation text to copy it.": "请选择引用文本并复制。",
+    "Original figure from the paper.": "论文原始配图。",
+    "Read the original paper": "阅读原始论文",
+    "Website": "官方网站",
+    "Everyday": "日常一刻",
+    "At ICML": "ICML 海报合影",
+    "Hanmo Chen beside a terracotta wall": "陈翰墨在陶土色墙边",
+    "Hanmo Chen standing beside a research poster at ICML": "陈翰墨在 ICML 研究海报旁合影",
+    "Photo storage is unavailable in this browser.": "当前浏览器无法使用照片存储。",
+    "Local photo storage is unavailable.": "本地照片存储不可用。",
+    "Storage operation was cancelled.": "存储操作已取消。",
+    "No images added. Choose JPEG, PNG, WebP, AVIF, or GIF files under 16 MB.": "未添加照片。请选择小于 16 MB 的 JPEG、PNG、WebP、AVIF 或 GIF 文件。",
+    "Please give this photograph a title.": "请为这张照片填写标题。",
+    "Photograph details saved in this browser.": "照片信息已保存在当前浏览器中。",
+    "Unable to save. Local storage may be full.": "无法保存，本地存储空间可能已满。",
+    "Local preview removed. The original file is unchanged.": "本地预览已移除，原始文件保持不变。",
+    "Unable to remove this preview.": "无法移除这张预览。"
+  },
+  "html": {
+    "about.bio": "我目前是<a href=\"https://www.xidian.edu.cn/\" target=\"_blank\" rel=\"noopener noreferrer\">西安电子科技大学</a>杭州研究院的硕士研究生，导师为<span class=\"inline-emphasis\">Cheng Deng 教授</span>。",
+    "news.vivo-internship": "加入 <a href=\"#experience-vivo\">vivo</a>，担任影像算法实习生（2026 年 4 月至 10 月），导师为 <strong>Peng-Tao Jiang</strong>，研究视频与立体声音频的联合生成。",
+    "news.icml-2026-spotlight": "论文 <a href=\"#paper-pst\">Beyond Global Alignment</a> 获选为 <strong>ICML 2026 Spotlight</strong> 论文（CCF-A）。",
+    "news.earnet-journal": "论文 <a href=\"#paper-earnet\">抗多径机械臂标定方法</a> 发表于 <strong>Computers &amp; Electrical Engineering</strong>。",
+    "news.acm-mm-2025": "论文 <a href=\"#paper-astf\">AStF</a> 被 <strong>ACM Multimedia 2025</strong> 接收（CCF-A）。",
+    "news.national-scholarship-2025": "获得 <strong>2025 年硕士研究生国家奖学金</strong>。",
+    "news.xidian-masters": "进入<a href=\"#education-xidian\">西安电子科技大学</a>杭州研究院攻读硕士学位，导师为 Cheng Deng 教授。",
+    "news.zjut-graduation": "从<a href=\"#education-zjut\">浙江工业大学</a>计算机科学与技术专业本科毕业，同时就读于健行学院。",
+    "news.hengxinyan-start": "成为<a href=\"#experience-hengxinyan\">恒新研光电</a>联合创始人兼影像算法工程师，开发天文图像增强、星点检测、图像配准与深空图像叠加算法。",
+    "news.xinchen-internship": "加入<a href=\"#experience-xinchen\">西湖心辰</a>，担任自然语言处理算法实习生（2023 年 11 月至 2024 年 4 月）。"
+  },
+  "photographs": {
+    "photo-a53bcb500e5b04": {
+      "title": "当城市安静下来",
+      "alt": "城市的天际线映衬在紫色与珊瑚色交织的暮空下。"
+    },
+    "photo-279e73693cd59c": {
+      "title": "街道尽头的高塔",
+      "alt": "低矮楼房之间的窄街，通向远处高耸的玻璃大楼。"
+    },
+    "photo-d58b61cde69a69": {
+      "title": "招牌与阳光之间",
+      "alt": "阳光下的街道，两旁是彩色店面与交错的架空电线。"
+    },
+    "photo-fe0f084db732f1": {
+      "title": "红色的士一列",
+      "alt": "密集的彩色店招下，红色出租车排成一列。"
+    },
+    "photo-b188c6da31209e": {
+      "title": "向上生长的城市",
+      "alt": "绿树成荫的街道上方，是紧密排列的公寓立面。"
+    },
+    "photo-9d51d012acc948": {
+      "title": "庙宇屋顶之上",
+      "alt": "一架飞机掠过传统庙宇装饰繁复的屋顶。"
+    },
+    "photo-a96c06a557bfd9": {
+      "title": "天际线之间的绿意",
+      "alt": "城市远景围绕着绿色公园与蜿蜒水道。"
+    },
+    "photo-9544c4563f9ba8": {
+      "title": "蓝调时刻的棕榈",
+      "alt": "棕榈树的剪影映衬着傍晚最后一抹粉色光线。"
+    },
+    "photo-445957cb78841d": {
+      "title": "滨水之城的月亮",
+      "alt": "明月悬在亮起灯光的城市上方，天际线倒映在暗色水面中。"
+    },
+    "photo-b255766aa91259": {
+      "title": "一束掠过的光",
+      "alt": "树叶框住深蓝色暮空，一架飞机从中飞过。"
+    },
+    "photo-48b59acd3f21f1": {
+      "title": "在音乐厅里聆听",
+      "alt": "装饰华丽的管风琴前，演出者与观众共处一室。"
+    },
+    "photo-190e65ae02c46e": {
+      "title": "老树荫下",
+      "alt": "阳光穿过一棵大树舒展的绿色枝叶。"
+    },
+    "photo-e514e110054066": {
+      "title": "红砖与枝叶",
+      "alt": "一棵大树的树冠围住了红砖建筑。"
+    },
+    "photo-803bd7331d2944": {
+      "title": "红墙上的叶影",
+      "alt": "红墙的栅栏窗旁，树叶与阴影交叠。"
+    },
+    "photo-24e36cbbf364cb": {
+      "title": "蓝色海港",
+      "alt": "平静的蓝色水面彼岸，是现代建筑与滨水街区。"
+    },
+    "photo-a7122d2faf9737": {
+      "title": "海湾彼岸",
+      "alt": "晴朗的蓝天下，宽阔的滨水天际线向远处展开。"
+    },
+    "photo-74b2c4d57afdd3": {
+      "title": "远山的层次",
+      "alt": "一只鸟飞过层层叠叠的蓝色山脊。"
+    },
+    "photo-c5d717c0bbaa80": {
+      "title": "高树之间",
+      "alt": "山林中，高大的针叶树下站着一个小小的身影。"
+    },
+    "photo-2c07d7a9be421a": {
+      "title": "安静的停驻",
+      "alt": "一只浅褐色的小鸟停在绿叶间的枝头。"
+    },
+    "photo-7fb37ee27cf75e": {
+      "title": "崖壁旁的月亮",
+      "alt": "蓝天下，一轮淡淡的白昼月亮悬在陡峭岩壁旁。"
+    },
+    "photo-18d1d4c2c3e3bb": {
+      "title": "地平线最后的暖意",
+      "alt": "橙色暮光与零散云朵，覆在湖水和暗色山峦上方。"
+    },
+    "photo-be880fe512eb20": {
+      "title": "楼宇之间的落日",
+      "alt": "低垂的太阳从暗色建筑间照过来，在水面上留下倒影。"
+    },
+    "photo-7e574809d077c5": {
+      "title": "流云之下的城市",
+      "alt": "滨水城市的上空，粉色与灰色的晚霞翻涌。"
+    },
+    "photo-1a62d9c27d5f2e": {
+      "title": "余烬般的天空",
+      "alt": "橙金色暮空下，城市的天际线化作深色剪影。"
+    },
+    "photo-758bfbd7fc2ec8": {
+      "title": "燃烧的地平线",
+      "alt": "金色云层铺展在城市剪影上方，夕阳映照水面。"
+    },
+    "photo-cc32014198a94f": {
+      "title": "紫色余晖",
+      "alt": "城市滨水区域的水面，倒映着粉紫色晚霞。"
+    },
+    "photo-91c797ef59dc07": {
+      "title": "一小片阳光",
+      "alt": "一束暖阳穿过地面的树叶与草地。"
+    },
+    "photo-1b40f83e4bf988": {
+      "title": "望向傍晚",
+      "alt": "一个背影站在柔和的粉蓝色暮空下。"
+    },
+    "photo-18b1c8cbab6685": {
+      "title": "蓝天下的枝条",
+      "alt": "光秃的树枝伸向晴朗的蓝天。"
+    },
+    "photo-639ff161713cf0": {
+      "title": "杯中的光",
+      "alt": "深色背景前，一杯气泡饮料透出逆光。"
+    },
+    "photo-959017f3b3b4fb": {
+      "title": "庙宇周围的城市",
+      "alt": "大幅庙宇屋顶周围，是树木与向远处延伸的城市。"
+    },
+    "photo-4da2b88e277fc5": {
+      "title": "鹿角下的静谧",
+      "alt": "柔和的日光中，一只鹿站在绿树下。"
+    },
+    "photo-9a7602587d5eb1": {
+      "title": "海边的两束光",
+      "alt": "两座海岸灯塔俯瞰蓝色海面与来往船只。"
+    },
+    "photo-fb7ac7e4f9c172": {
+      "title": "清水中的两尾鱼",
+      "alt": "清澈的青绿色池水里，两尾橙色的鱼游过石头上方。"
+    },
+    "photo-ff9b9a66930483": {
+      "title": "一池翡翠",
+      "alt": "岩壁与垂下的枝叶之间，是清澈的绿色水面。"
+    },
+    "photo-f49d49f76c9f50": {
+      "title": "古桥边的花",
+      "alt": "湖水与低矮的石拱桥旁，黄色花朵盛开。"
+    },
+    "photo-d8bfb9856ed8fa": {
+      "title": "秋色映着天空",
+      "alt": "黄色叶片与纤细枝条，映衬着蓝色天空。"
+    },
+    "photo-7ed3f93deb7334": {
+      "title": "拱桥与倒影",
+      "alt": "石桥的拱洞倒映在平静的绿色水面中。"
+    },
+    "photo-25902822fb061d": {
+      "title": "穿过秋天的小路",
+      "alt": "对称的园中小路穿过秋树，通向一座小建筑。"
+    },
+    "photo-2b1e9339899930": {
+      "title": "午后光线里的校园",
+      "alt": "校园高楼下，草坪与秋日枝叶铺开。"
+    },
+    "photo-799e8f13e31105": {
+      "title": "草坪上的午后",
+      "alt": "阳光照着草坪，人们在白色天幕旁休息。"
+    },
+    "photo-ed863ab34d86cd": {
+      "title": "红叶与高窗",
+      "alt": "红色秋叶框住一栋高楼。"
+    },
+    "photo-8c70ed0f8fa507": {
+      "title": "树后的曲线",
+      "alt": "鲜红的秋树后，是一栋曲线舒展的现代建筑。"
+    },
+    "photo-1399172af7dbfe": {
+      "title": "天空下的名字",
+      "alt": "晴空与淡月之下，是大学建筑的立面与标识。"
+    },
+    "photo-1027b4e6193bf6": {
+      "title": "暖光中的连廊",
+      "alt": "傍晚的光线落在现代校园建筑与高架连廊上。"
+    },
+    "photo-336d89a9793500": {
+      "title": "光的树冠下",
+      "alt": "彩色发光结构向夜空舒展开来。"
+    },
+    "photo-d6124d920b396e": {
+      "title": "水面上的窗影",
+      "alt": "现代建筑的立面倒映在安静的矩形水池中。"
+    },
+    "photo-c4610b9e7cc561": {
+      "title": "夜色里的花园",
+      "alt": "形如树木的灯光装置，在夜间花园上方发亮。"
+    },
+    "photo-14033a3b18db58": {
+      "title": "暮色中的圆楼",
+      "alt": "一栋圆形校园建筑与邻近楼宇倒映在水面中。"
+    },
+    "photo-09a1d3ad292235": {
+      "title": "午后的一个角落",
+      "alt": "校园建筑的几何立面下，草坪上搭着白色天幕。"
+    },
+    "photo-5d83830b0e9eea": {
+      "title": "垂直的节奏",
+      "alt": "暖色的竖向建筑构件旁，是光秃的枝条与蓝天。"
+    },
+    "photo-d0ccc72944afb2": {
+      "title": "向上伸展的秋天",
+      "alt": "一棵高大的红叶树，伸向浅蓝色天空。"
+    },
+    "photo-677344dea346bd": {
+      "title": "阳光穿过树丛",
+      "alt": "低垂的金色阳光穿过一片纤细的树木。"
+    },
+    "photo-e191454773d811": {
+      "title": "天际线下的花",
+      "alt": "密集的现代高楼前，紫色花朵盛开。"
+    },
+    "photo-ba025f6f426b1b": {
+      "title": "金色地毯",
+      "alt": "树干下的草地洒满阳光，也散落着黄色叶片。"
+    },
+    "photo-ae2b7aa27a8da5": {
+      "title": "留住光的叶子",
+      "alt": "暖色斑驳的光线中，金色叶片静落在草地里。"
+    },
+    "photo-75c0963d4fd3fa": {
+      "title": "渐红的花园",
+      "alt": "黄色秋树下，一大片红色植物铺展开来。"
+    },
+    "photo-06e360a1c37f0c": {
+      "title": "柔软的季节",
+      "alt": "秋日花园里，粉红色植物在树下蔓延。"
+    },
+    "photo-9665cf1c04ffbf": {
+      "title": "一片叶与许多石子",
+      "alt": "深色碎石上，静躺着一片黄叶。"
+    },
+    "photo-5531f571d52ea0": {
+      "title": "漫长的秋日林荫道",
+      "alt": "远处的人影走在落叶铺满的林间小路上。"
+    },
+    "photo-8bcff2063412ad": {
+      "title": "石头上的细线",
+      "alt": "纤细的粉色枝茎，横过纹理丰富的灰色石子。"
+    },
+    "photo-c4e5b1097a5f46": {
+      "title": "穿过粉色的海",
+      "alt": "一条石路穿过高高的粉色观赏草。"
+    },
+    "photo-a24cf7014c0507": {
+      "title": "暖色红砖上的文字",
+      "alt": "温暖的午后光线中，红砖墙上的立体文字。"
+    },
+    "photo-6f98019b000c10": {
+      "title": "适合漫步的街道",
+      "alt": "老砖建筑之间，行人走过绿树成荫的街道。"
+    },
+    "photo-ebb6f37d7d695f": {
+      "title": "小小守卫者",
+      "alt": "一只奶油色与橘色相间的猫，卧在灰色石板上。"
+    },
+    "photo-f8eaf3ff2b30ff": {
+      "title": "阳光里的座位",
+      "alt": "一只橘猫坐在斑驳的红色木椅上。"
+    },
+    "photo-c854485c1aa6c9": {
+      "title": "湖水休憩之处",
+      "alt": "结冰的山间湖泊，环抱在林坡与雪峰之间。"
+    },
+    "photo-ae241e506af67a": {
+      "title": "河流穿过山谷",
+      "alt": "清澈的绿色河流，蜿蜒在森林覆盖的群山之间。"
+    },
+    "photo-4a6fcdaab3e978": {
+      "title": "流动的青绿",
+      "alt": "泛着白沫的青绿色河水，绕过暗色河石。"
+    },
+    "photo-b9c5477b2776c9": {
+      "title": "河水变换颜色",
+      "alt": "鲜亮的青绿色河流里，白色水花与水下岩石交错。"
+    },
+    "photo-975def5f85b96e": {
+      "title": "清水上方的枝条",
+      "alt": "光秃的枝条垂在浅蓝色、透明的流水上方。"
+    },
+    "photo-c462edfa6620da": {
+      "title": "倒映在蓝色里的森林",
+      "alt": "暗色枝条与倒影，映衬着明亮的青绿色水面。"
+    },
+    "photo-38e15bb49b9f12": {
+      "title": "湖对岸的塔",
+      "alt": "亮灯的塔与金色山坡，倒映在暗色湖面中。"
+    },
+    "photo-54b7ca43b7b3f8": {
+      "title": "冬日水面上的枝条",
+      "alt": "浅色冰面上，一根落枝伴着长长的蓝色阴影。"
+    },
+    "photo-8f91d563343de9": {
+      "title": "水流过青苔",
+      "alt": "林木覆盖的群山下，水流层层跌过覆有青苔的岩石。"
+    },
+    "photo-fc17376a5aa4f7": {
+      "title": "群山展开",
+      "alt": "晴空与低垂的冬日阳光下，林木覆盖的山脊向远方展开。"
+    },
+    "photo-a7681d0f489b30": {
+      "title": "水边的芦苇",
+      "alt": "干枯的芦苇倾向平静的棕绿色水面。"
+    },
+    "photo-fc9b20081e79c5": {
+      "title": "冬日细枝之间",
+      "alt": "一只褐色小鸟停在纤细的枯枝之间。"
+    },
+    "photo-1182d6cf5ac6e8": {
+      "title": "枝头的片刻",
+      "alt": "一只灰褐色、尾部带暖色的小鸟，停在细枝上。"
+    },
+    "photo-c76fe49442d4c2": {
+      "title": "藏起来的访客",
+      "alt": "一只小鸟依偎在落叶树的枝条间。"
+    },
+    "photo-b6b5f238e54372": {
+      "title": "冬日的陪伴",
+      "alt": "柔和的冬日光线中，一只圆滚滚的褐色小鸟停在浅色枝条间。"
+    },
+    "photo-00960217f96056": {
+      "title": "层层青绿",
+      "alt": "雪地旁的浅色岩石上，青绿色矿物池层层展开。"
+    },
+    "photo-36c1c502873801": {
+      "title": "雪下的色彩",
+      "alt": "青绿相间的阶梯状水池，被片片白雪围绕。"
+    },
+    "photo-d02c004fe5e0ce": {
+      "title": "冬日边缘的水池",
+      "alt": "积雪的岸边之间，是蓝绿色矿物池与一棵枯树。"
+    },
+    "photo-9f02cb936c2ddb": {
+      "title": "静山之上的太阳",
+      "alt": "金色太阳悬在朦胧的山脊上方，一根枝条化作剪影。"
+    },
+    "photo-3056d518d30b9e": {
+      "title": "冬日的一抹玫瑰色",
+      "alt": "一只玫瑰色小鸟停在光秃的枝条间。"
+    },
+    "photo-0fffa4263c02f7": {
+      "title": "琥珀色的对称",
+      "alt": "室内暖色发光墙板，倒映在光洁的地面上。"
+    },
+    "photo-743d3333d4b416": {
+      "title": "白色几何与蓝天",
+      "alt": "白色的几何建筑立面，映衬着晴朗的蓝天。"
+    },
+    "photo-3832bb6e053de9": {
+      "title": "云海之上的山峰",
+      "alt": "覆雪的尖锐山峰，从低垂的白云上方显露出来。"
+    },
+    "photo-ddc0772076ea04": {
+      "title": "金色的校园",
+      "alt": "校园高楼接住了落日温暖的光线。"
+    },
+    "photo-9a2b68c0115ce3": {
+      "title": "格窗之中的光",
+      "alt": "现代建筑重复排列的窗户里，映着金色倒影。"
+    },
+    "photo-97888285e57d15": {
+      "title": "花开到街边",
+      "alt": "城市街道旁，粉色开花灌木繁盛生长。"
+    },
+    "photo-dfbb5474de2df4": {
+      "title": "树冠中的两个季节",
+      "alt": "柔和的阳光中，红叶与绿叶组成层层树冠。"
+    },
+    "photo-bb96a4bd6d147e": {
+      "title": "安静的庙宇回廊",
+      "alt": "阴凉的木质庙宇走廊，向绿树与小型神龛敞开。"
+    },
+    "photo-14c15f8d9d65fb": {
+      "title": "瓦檐之下",
+      "alt": "传统瓦檐与木柱围住一方绿色庭院。"
+    },
+    "photo-a9cee37102379d": {
+      "title": "树间的亭子",
+      "alt": "一座传统小亭，被鲜绿的树木环绕。"
+    },
+    "photo-c525237db44262": {
+      "title": "绿色的屋顶",
+      "alt": "阳光穿过拱起的新绿树冠。"
+    },
+    "photo-486a7a7eebaae8": {
+      "title": "通往绿意的门",
+      "alt": "浓密的树冠下，立着一座古老的石门。"
+    },
+    "photo-bdeab6ea4624bd": {
+      "title": "白色立面与流云",
+      "alt": "蓝天白云下，一栋白色古典建筑的立面。"
+    },
+    "photo-8f3b4ecb850c25": {
+      "title": "半明半暗的庭院",
+      "alt": "枝叶之间，红色庙墙与传统屋顶若隐若现。"
+    },
+    "photo-7619c853f1bb89": {
+      "title": "小巷的转弯处",
+      "alt": "安静的坡道小巷，弯过店面与老建筑。"
+    },
+    "photo-e16aaa63785a06": {
+      "title": "雨前的城市",
+      "alt": "深蓝色雨云与远山下，城市渐渐亮起灯光。"
+    },
+    "photo-5dccd899ea54fa": {
+      "title": "潮汐边的标记",
+      "alt": "多云天空下，岩石海岸旁立着一个孤独的海上标记。"
+    },
+    "photo-82dfdb4aafae3b": {
+      "title": "海港里的线条",
+      "alt": "蓝色水边，避风港、防波堤与滨水建筑铺展开来。"
+    },
+    "photo-a200b497eb29e5": {
+      "title": "柔和的倒影",
+      "alt": "粉色植物、绿色叶片与暗色轮廓，倒映在水面中。"
+    },
+    "photo-28d58e752ebc48": {
+      "title": "石与雾",
+      "alt": "逆光的薄雾，飘在暗色石头与枝叶之间。"
+    },
+    "photo-b9e56fa7c51deb": {
+      "title": "海中的石柱",
+      "alt": "高大的海蚀柱与长着绿草的陡崖，立在青绿色海水之上。"
+    },
+    "photo-2c3ecc5dfbe3d6": {
+      "title": "消失在雾中的悬崖",
+      "alt": "顶部长着草的海岸悬崖，一层层隐入海雾。"
+    },
+    "photo-72b4f19b22b49e": {
+      "title": "傍晚的小巷",
+      "alt": "柔和的暮光中，一条窄街穿过彩色老建筑之间。"
+    },
+    "photo-85c5e622490fc0": {
+      "title": "四格窗里的安静",
+      "alt": "深色四格窗框住了浅色天空与绿色风景。"
+    },
+    "photo-300c7187c2bf40": {
+      "title": "海湾旁的家",
+      "alt": "阴天下，滨水处排列着一行彩色住宅。"
+    },
+    "photo-067a934e53a05b": {
+      "title": "餐桌之间",
+      "alt": "俯瞰一桌共餐，彩色菜肴与饮料摆满桌面。"
+    },
+    "photo-a54f8f3d98d330": {
+      "title": "风塑造的形状",
+      "alt": "灰色天空下，一棵被风吹斜的孤树立在开阔绿地上。"
+    },
+    "photo-4ee006637d5c5f": {
+      "title": "悬崖边的音乐",
+      "alt": "一位坐着的街头乐手与一名路人，位于俯瞰绿色悬崖的石墙旁。"
+    },
+    "photo-a5cd33c46398f5": {
+      "title": "画中的小镇",
+      "alt": "一块彩色插画标牌，描绘着店铺、街道与小镇广场。"
+    }
+  }
+}

@@ -57,7 +57,7 @@ function newsItem(item) {
     }
     return part.strong ? `<strong>${escape(part.text)}</strong>` : escape(part.text);
   }).join('');
-  return `<li class="news-item" id="news-${escape(item.id)}" data-news-category="${escape(item.category.toLowerCase())}"><time class="news-date" datetime="${escape(item.date)}">${escape(item.dateLabel)}</time><div class="news-copy"><span class="news-category"><span class="news-category-square" aria-hidden="true"></span>${escape(item.category)}</span><p>${content}</p></div><a class="news-jump" href="${escape(item.target)}" aria-label="${escape(item.jumpLabel)}">View details</a></li>`;
+  return `<li class="news-item" id="news-${escape(item.id)}" data-news-category="${escape(item.category.toLowerCase())}"><time class="news-date" datetime="${escape(item.date)}">${escape(item.dateLabel)}</time><div class="news-copy"><span class="news-category"><span class="news-category-square" aria-hidden="true"></span>${escape(item.category)}</span><p data-i18n-html="news.${escape(item.id)}">${content}</p></div><a class="news-jump" href="${escape(item.target)}" aria-label="${escape(item.jumpLabel)}">View details</a></li>`;
 }
 function newsTimeline(items) {
   return `<ol class="news-timeline">${items.map(newsItem).join('\n')}</ol>`;
@@ -67,12 +67,25 @@ function photograph(photo, labels) {
   return `<figure class="photograph"><a class="photograph-button" href="${escape(photo.src)}" data-photo-id="${escape(photo.id)}" aria-label="View ${escape(photo.title)}"><img src="${escape(thumbnail)}" alt="${escape(photo.alt || photo.title)}" loading="lazy" decoding="async" width="${Number(photo.thumbnailWidth || photo.width)}" height="${Number(photo.thumbnailHeight || photo.height)}"></a><figcaption><div class="photograph-caption"><h3>${escape(photo.title)}</h3><span>${escape(photo.location || '')}</span></div><p class="photograph-category">${escape(labels[photo.category] || photo.category)}</p></figcaption></figure>`;
 }
 export async function build({ quiet = false, clean = true } = {}) {
-  const [profile, publications, photographs, news, portraits, photographyCategories] = await Promise.all([readJSON('profile.json'), readJSON('publications.json'), readJSON('photographs.json'), readJSON('news.json'), readJSON('portraits.json'), readJSON('photography-categories.json')]);
+  const [profile, publications, photographs, news, portraits, photographyCategories, localized] = await Promise.all([readJSON('profile.json'), readJSON('publications.json'), readJSON('photographs.json'), readJSON('news.json'), readJSON('portraits.json'), readJSON('photography-categories.json'), readJSON('translations.zh-CN.json')]);
+  const translations = { strings: { ...localized.strings }, html: localized.html };
+  for (const photo of photographs) {
+    const translated = localized.photographs[photo.id];
+    if (!translated?.title || !translated?.alt) throw new Error(`Missing Chinese photograph text: ${photo.id}`);
+    translations.strings[photo.title] = translated.title;
+    translations.strings[photo.alt] = translated.alt;
+  }
+  for (const item of news) if (!translations.html[`news.${item.id}`]) throw new Error(`Missing Chinese news: ${item.id}`);
+  for (const paper of publications) {
+    for (const value of [paper.title, paper.summary, paper.imageCaption, ...paper.keywords]) {
+      if (!translations.strings[value]) throw new Error(`Missing Chinese publication text: ${paper.id}: ${value}`);
+    }
+  }
   // Delete only this project's resolved build directory; private research files never enter it.
   if (dist !== path.join(root, 'dist') || path.dirname(dist) !== root) throw new Error('Unexpected output directory.');
   if (clean) await rm(dist, { recursive: true, force: true });
   await mkdir(path.join(dist, 'data'), { recursive: true });
-  const files = ['styles.css', 'reading.css', 'theme.js', 'app.js', 'gallery.js', '.nojekyll'];
+  const files = ['styles.css', 'reading.css', 'i18n.css', 'theme.js', 'app.js', 'gallery.js', 'i18n.js', '.nojekyll'];
   await Promise.all(files.map(file => cp(path.join(root, file), path.join(dist, file))));
   await cp(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
   let index = await readFile(path.join(root, 'index.html'), 'utf8');
@@ -93,10 +106,11 @@ export async function build({ quiet = false, clean = true } = {}) {
   const sourceData = { profile, publications, photographs, news, portraits, photographyCategories };
   const serialized = JSON.stringify(sourceData).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
   await writeFile(path.join(dist, 'data', 'content.js'), `window.SITE_DATA = ${serialized};\n`);
+  await writeFile(path.join(dist, 'data', 'translations.js'), `window.SITE_TRANSLATIONS = ${JSON.stringify(translations).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n`);
   await writeFile(path.join(dist, 'index.html'), index);
   const labels = Object.fromEntries(photographyCategories.map(category => [category.id, category.label]));
   const filterCategories = [{ id: 'All', label: 'All photographs', labelZh: '全部作品' }, ...photographyCategories];
-  const filters = filterCategories.map(category => `<button class="filter-button${category.id === 'All' ? ' is-active' : ''}" data-photo-filter="${escape(category.id)}" type="button" aria-pressed="${category.id === 'All'}" title="${escape(category.labelZh)}"><span>${escape(category.label)}</span><span class="filter-count">${category.id === 'All' ? photographs.length : photographs.filter(photo => photo.category === category.id).length}</span></button>`).join('');
+  const filters = filterCategories.map(category => `<button class="filter-button${category.id === 'All' ? ' is-active' : ''}" data-photo-filter="${escape(category.id)}" type="button" aria-pressed="${category.id === 'All'}" title="${escape(category.label)}"><span>${escape(category.label)}</span><span class="filter-count">${category.id === 'All' ? photographs.length : photographs.filter(photo => photo.category === category.id).length}</span></button>`).join('');
   let photography = await readFile(path.join(root, 'photography.html'), 'utf8');
   for (const [slot, value] of Object.entries({
     '<!-- PHOTO_FILTERS -->': filters,

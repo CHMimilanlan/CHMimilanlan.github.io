@@ -12,16 +12,19 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reading.css">
+  <link rel="stylesheet" href="i18n.css">
   <script src="theme.js"></script>
   <script src="data/content.js" defer></script>
+  <script src="data/translations.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="i18n.js" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="./" aria-label="Hanmo Chen home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13"/><ellipse cx="20" cy="20" rx="6" ry="16" transform="rotate(40 20 20)"/><path d="M3 20h34"/><circle class="brand-dot" cx="30" cy="10" r="3"/></svg></span><span>hanmo<span class="brand-period">.</span></span></a>
     <nav class="desktop-nav" aria-label="Main navigation"><a href="#about" data-section="about">About</a><a href="#news" data-section="news">News</a><a href="#publications" data-section="publications">Publications</a><a href="#experience" data-section="experience">Experience</a><a href="photography.html">Photography</a></nav>
-    <div class="header-actions"><a class="header-contact" href="#contact">Let’s talk</a><button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"/></svg></button><button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+    <div class="header-actions"><a class="header-contact" href="#contact">Let’s talk</a><button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Chinese" translate="no" hidden><span class="language-en" lang="en">EN</span><span class="language-divider" aria-hidden="true">/</span><span class="language-zh" lang="zh-CN">中</span></button><button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"/></svg></button><button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
   </header>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#about">About Me</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Education & Experience</a><a href="photography.html">Photography</a><a href="#contact">Get in touch</a></nav>
   <main id="main">
@@ -30,7 +33,7 @@
         <div class="eyebrow hero-eyebrow"><span class="tiny-aperture" aria-hidden="true"></span> ABOUT ME / MULTIMODAL AI</div>
         <div class="name-line"><h1 id="hero-title">Hanmo <span>Chen<span class="name-period">.</span></span></h1><span class="chinese-name" lang="zh-CN">陈翰墨</span></div>
         <p class="hero-statement">My work connects<br><em>video, sound & motion.</em></p>
-        <p class="hero-bio">I’m a master’s student at the Hangzhou Institute of <a href="https://www.xidian.edu.cn/" target="_blank" rel="noopener noreferrer">Xidian University</a>, advised by <span class="inline-emphasis">Prof. Cheng Deng</span>.</p>
+        <p class="hero-bio" data-i18n-html="about.bio">I’m a master’s student at the Hangzhou Institute of <a href="https://www.xidian.edu.cn/" target="_blank" rel="noopener noreferrer">Xidian University</a>, advised by <span class="inline-emphasis">Prof. Cheng Deng</span>.</p>
         <div class="hero-focus about-focus" aria-label="Research focus"><span>Joint video–audio generation</span><span>Multimodal understanding & generation</span><span>Human motion modeling</span></div>
         <a class="hero-next" href="#research-world-models"><span>EXPLORING NEXT</span><strong>World models & embodied intelligence</strong></a>
         <div class="about-more"><p>I study spatially aligned stereo audio, motion–language correspondence, and efficient video diffusion. I’m also beginning to explore world models and embodied intelligence as a new research direction.</p><p>Alongside research, I develop astronomical imaging algorithms for image enhancement, star detection, registration, and deep-sky stacking.</p></div>

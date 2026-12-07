@@ -117,7 +117,10 @@
     if (card?.hidden) filterPapers('all');
     if (scroll) requestAnimationFrame(() => target.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
   }
-  $$('a[href^="#"]').forEach(link => link.addEventListener('click', () => revealDestination(link.getAttribute('href'))));
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) revealDestination(link.getAttribute('href'));
+  });
   window.addEventListener('hashchange', () => revealDestination(location.hash, true));
   revealDestination(location.hash, true);
   $$('.paper-figure-button').forEach(button => button.addEventListener('click', () => {
