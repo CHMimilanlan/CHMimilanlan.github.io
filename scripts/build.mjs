@@ -124,7 +124,7 @@ export async function build({ quiet = false, clean = true } = {}) {
   }
   // A fresh viewer must use the matching loading logic, styles, and messages,
   // even when a visitor still has the previous release in the browser cache.
-  for (const file of ['gallery.js', 'reading.css', 'data/translations.js']) {
+  for (const file of ['gallery.js', 'reading.css', 'data/content.js', 'data/translations.js']) {
     const version = createHash('sha256').update(await readFile(path.join(dist, file))).digest('hex').slice(0, 12);
     photography = photography.replaceAll(`"${file}"`, `"${file}?v=${version}"`);
   }

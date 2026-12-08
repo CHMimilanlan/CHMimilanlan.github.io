@@ -49,20 +49,20 @@ npm run build
 
 个人主页与摄影页顶部均提供 `EN / 中` 语言按钮。首次访问默认使用英文，点击可即时切换为中文或切回英文；浏览器会记住选择，刷新、进入摄影页或返回首页时继续使用。同一网站的其他标签页也会同步语言偏好。
 
-中文覆盖导航、个人介绍、研究方向、新闻、教育和工作经历、荣誉，以及全部 115 张摄影作品的标题和说明。按用户要求，Selected publications 整个章节在中文模式下也使用英文，包括章节标题、筛选、数量、论文题名与简介、关键词、论文配图弹窗、引用弹窗及引用复制提示。摄影筛选、照片切换、主题按钮和邮箱复制提示使用当前页面语言。
+中文覆盖导航、个人介绍、研究方向、新闻、教育和工作经历、荣誉，以及全部 118 张摄影作品的标题和说明。按用户要求，Selected publications 整个章节在中文模式下也使用英文，包括章节标题、筛选、数量、论文题名与简介、关键词、论文配图弹窗、引用弹窗及引用复制提示。摄影筛选、照片切换、主题按钮和邮箱复制提示使用当前页面语言。
 
 翻译在网站本地完成，不调用第三方翻译服务。切换时保留当前筛选、照片、弹窗和阅读位置；禁用浏览器存储时仍可在当前页面切换语言。中文文案在 `data/translations.zh-CN.json` 中维护，构建会检查每篇论文、每条新闻和每张摄影作品的翻译完整性。
 
 ## 摄影作品集
 
-当前已将用户指定目录的 115 张照片正式加入 `assets/photography/` 与 `data/photographs.json`，可直接随网站部署，不依赖浏览器临时存储。每张照片均有标题、替代文字和分类。
+当前已将用户指定目录的 118 张照片正式加入 `assets/photography/` 与 `data/photographs.json`，可直接随网站部署，不依赖浏览器临时存储。每张照片均有标题、替代文字和分类。第二批新增的黄色花簇、水面双鸭与灯下花枝分别归入自然风景、动物与夜景暮色，并放在合集前部。
 
 | 分类 | 标识 | 数量 |
 | --- | --- | --- |
-| 自然风景 / Landscapes | Nature | 34 |
+| 自然风景 / Landscapes | Nature | 35 |
 | 城市建筑 / Cities & Architecture | Cities | 38 |
-| 夜景暮色 / Night & Twilight | Night | 15 |
-| 动物 / Wildlife | Wildlife | 10 |
+| 夜景暮色 / Night & Twilight | Night | 16 |
+| 动物 / Wildlife | Wildlife | 11 |
 | 光影细节 / Light & Details | Details | 13 |
 | 人物与日常 / People & Moments | Everyday | 5 |
 
@@ -80,7 +80,7 @@ python scripts/import-photos.py "D:\Photography" --category Nature
 
 可通过 `--catalog` 传入按相对文件名索引的 JSON，为每张照片配置 title、alt、category、caption 和 location。原文件不会修改；重复导入按文件内容 SHA-256 去重。完整来源与校验记录只保存在私有的 `research/photography-import.json`，不会进入部署或打包文件。
 
-摄影页的本地预览按钮可临时尝试新增照片，保存在当前浏览器 IndexedDB 中。此功能与已经导入网站项目的 115 张正式作品分开处理。
+摄影页的本地预览按钮可临时尝试新增照片，保存在当前浏览器 IndexedDB 中。此功能与已经导入网站项目的 118 张正式作品分开处理。
 
 ## 部署到 GitHub Pages
 
