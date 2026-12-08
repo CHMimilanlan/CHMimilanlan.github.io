@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir, cp, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 export const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 export const dist = path.resolve(root, 'dist');
@@ -120,6 +121,12 @@ export async function build({ quiet = false, clean = true } = {}) {
   })) {
     if (!photography.includes(slot)) throw new Error(`Missing photography template slot: ${slot}`);
     photography = photography.replaceAll(slot, value);
+  }
+  // A fresh viewer must use the matching loading logic, styles, and messages,
+  // even when a visitor still has the previous release in the browser cache.
+  for (const file of ['gallery.js', 'reading.css', 'data/translations.js']) {
+    const version = createHash('sha256').update(await readFile(path.join(dist, file))).digest('hex').slice(0, 12);
+    photography = photography.replaceAll(`"${file}"`, `"${file}?v=${version}"`);
   }
   await writeFile(path.join(dist, 'photography.html'), photography);
   if (!quiet) console.log(`Built ${publications.length} publications, ${news.length} news updates, ${photographs.length} photographs.\nStatic website: ${dist}`);

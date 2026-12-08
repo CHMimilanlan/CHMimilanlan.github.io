@@ -12,8 +12,12 @@
   let selectedCategory = 'All';
   let visible = [];
   let currentId = null;
+  let photoRequest = 0;
+  let cancelPhotoLoad = null;
   let db;
   const dialog = $('#photo-dialog');
+  const photoStage = $('#photo-dialog-stage');
+  const photoStatus = $('#photo-load-status');
   if (isLocal) document.querySelectorAll('[data-local-control]').forEach(el => { el.hidden = false; });
   async function getDatabase() {
     if (!isLocal || !('indexedDB' in window)) return null;
@@ -81,13 +85,72 @@
     }));
     renderFilters(all);
   }
+  function clearPhotoImage() {
+    photoRequest++;
+    cancelPhotoLoad?.();
+    cancelPhotoLoad = null;
+    const image = $('#photo-dialog-image');
+    image.hidden = true;
+    image.removeAttribute('src');
+    image.alt = '';
+    photoStatus.hidden = true;
+    photoStage.setAttribute('aria-busy', 'false');
+  }
+  async function loadPhotoImage(photo, request) {
+    const image = new Image();
+    const isCurrent = () => request === photoRequest && currentId === photo.id && dialog.open;
+    let rejectLoad;
+    cancelPhotoLoad = () => {
+      image.onload = image.onerror = null;
+      image.removeAttribute('src');
+      rejectLoad?.(new Error('Photo load cancelled.'));
+    };
+    photoStage.setAttribute('aria-busy', 'true');
+    photoStatus.textContent = 'Loading photograph…';
+    photoStatus.hidden = false;
+    try {
+      const source = safeSrc(photo.src);
+      if (!source) throw new Error('Invalid photograph source.');
+      image.id = 'photo-dialog-image';
+      image.className = 'photo-dialog-image';
+      image.alt = photo.alt || photo.title;
+      image.decoding = 'async';
+      if (photo.width && photo.height) { image.width = photo.width; image.height = photo.height; }
+      if (typeof image.decode === 'function') {
+        image.src = source;
+        await image.decode();
+      } else {
+        await new Promise((resolve, reject) => {
+          rejectLoad = reject;
+          image.onload = resolve;
+          image.onerror = reject;
+          image.src = source;
+        });
+      }
+      if (!isCurrent()) return;
+      image.onload = image.onerror = null;
+      cancelPhotoLoad = null;
+      image.hidden = false;
+      $('#photo-dialog-image').replaceWith(image);
+      photoStatus.hidden = true;
+      photoStage.setAttribute('aria-busy', 'false');
+    } catch {
+      if (!isCurrent()) return;
+      image.onload = image.onerror = null;
+      image.removeAttribute('src');
+      cancelPhotoLoad = null;
+      photoStage.setAttribute('aria-busy', 'false');
+      photoStatus.textContent = 'Unable to load this photograph. Please try again.';
+      photoStatus.hidden = false;
+    }
+  }
+  dialog.addEventListener('close', () => { if (!dialog.open) clearPhotoImage(); });
   function showPhoto(id) {
     const photo = visible.find(item => item.id === id);
     if (!photo) return;
+    clearPhotoImage();
     currentId = id;
     $('#photo-dialog-title').textContent = photo.title;
-    $('#photo-dialog-image').src = safeSrc(photo.src);
-    $('#photo-dialog-image').alt = photo.alt || photo.title;
     $('#photo-title').textContent = photo.title;
     $('#photo-description').textContent = [categoryLabel(photo.category), photo.location, photo.caption, photo.date].filter(Boolean).join(' · ');
     $('#photo-position').textContent = `${visible.indexOf(photo) + 1} / ${visible.length}`;
@@ -100,6 +163,7 @@
       $('#edit-category').value = photo.category || 'Unsorted';
     }
     openDialog(dialog);
+    if (dialog.open) void loadPhotoImage(photo, photoRequest);
   }
   function movePhoto(step) {
     if (visible.length < 2) return;

@@ -23,7 +23,8 @@ for (const name of ['index.html', 'photography.html']) {
   for (const match of html.matchAll(/(?:href|src)="([^"#]*)"/g)) {
     const value = match[1];
     if (!value || /^(https?:|mailto:|data:|blob:)/.test(value)) continue;
-    const [file, hash] = value.split('#');
+    const [resource, hash] = value.split('#');
+    const file = resource.split('?')[0];
     const target = path.resolve(dist, file || name);
     try {
       const info = await stat(target);

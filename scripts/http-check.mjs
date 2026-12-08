@@ -4,6 +4,10 @@ const portraits = JSON.parse(await readFile(new URL('../data/portraits.json', im
 const photographs = JSON.parse(await readFile(new URL('../data/photographs.json', import.meta.url), 'utf8'));
 const photoSamples = [...new Map(photographs.map(photo => [photo.category, photo])).values()];
 const base = process.env.SITE_TEST_URL || 'http://127.0.0.1:4173';
+const galleryPage = await readFile(new URL('../dist/photography.html', import.meta.url), 'utf8');
+for (const [, resource] of galleryPage.matchAll(/(?:src|href)="([^"\s]+\?v=[a-f0-9]+)"/g)) {
+  assert.equal((await fetch(`${base}/${resource}`)).status, 200, `Versioned viewer resource: ${resource}`);
+}
 for (const route of ['/', '/photography.html', '/data/content.js', '/data/translations.js', '/i18n.js', '/i18n.css', '/styles.css', '/reading.css', '/app.js', '/gallery.js', ...portraits.flatMap(photo => [`/${photo.src}`, `/${photo.thumbnail}`]), ...photoSamples.flatMap(photo => [`/${photo.src}`, `/${photo.thumbnail}`]), '/assets/papers/pst-overview.webp', '/assets/papers/astf-overview.webp', '/assets/papers/pafu-kv-overview.webp', '/assets/papers/earnet-overview.webp', '/assets/papers/viper-overview.webp', '/assets/papers/stereo-overview.webp', '/assets/brands/xidian.png', '/assets/brands/zjut.png', '/assets/brands/xinchen.png', '/assets/fonts/manrope-latin.woff2']) {
   const response = await fetch(base + route, { signal: AbortSignal.timeout(5000) });
   assert.equal(response.status, 200, route);

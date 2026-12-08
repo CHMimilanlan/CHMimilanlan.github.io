@@ -278,7 +278,9 @@
     "Photograph details saved in this browser.": "照片信息已保存在当前浏览器中。",
     "Unable to save. Local storage may be full.": "无法保存，本地存储空间可能已满。",
     "Local preview removed. The original file is unchanged.": "本地预览已移除，原始文件保持不变。",
-    "Unable to remove this preview.": "无法移除这张预览。"
+    "Unable to remove this preview.": "无法移除这张预览。",
+    "Loading photograph…": "照片加载中…",
+    "Unable to load this photograph. Please try again.": "照片加载失败，请重试。"
   },
   "html": {
     "about.bio": "我目前是<a href=\"https://www.xidian.edu.cn/\" target=\"_blank\" rel=\"noopener noreferrer\">西安电子科技大学</a>杭州研究院的硕士研究生，导师为<span class=\"inline-emphasis\">Cheng Deng 教授</span>。",
