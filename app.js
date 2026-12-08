@@ -145,17 +145,69 @@
   $('#copy-citation')?.addEventListener('click', async () => toast(await copy(currentCitation) ? 'BibTeX copied.' : 'Select the citation text to copy it.', { english: true }));
 
   const portraits = state.portraits || [];
-  const portraitImage = $('#portrait-image');
+  let portraitImage = $('#portrait-image');
+  const portraitWindow = $('#portrait-switch');
+  const portraitStatus = $('#portrait-load-status');
   let portraitIndex = 0;
+  let portraitRequest = 0;
+  let cancelPortraitLoad = null;
+  async function loadPortrait(photo, request) {
+    const image = new Image();
+    const isCurrent = () => request === portraitRequest;
+    let rejectLoad;
+    cancelPortraitLoad = () => {
+      image.onload = image.onerror = null;
+      image.removeAttribute('src');
+      rejectLoad?.(new Error('Portrait load cancelled.'));
+    };
+    try {
+      image.id = 'portrait-image';
+      image.alt = photo.alt;
+      image.width = photo.width;
+      image.height = photo.height;
+      image.style.objectPosition = photo.position || '50% 50%';
+      image.decoding = 'async';
+      if (typeof image.decode === 'function') {
+        image.src = photo.src;
+        await image.decode();
+      } else {
+        await new Promise((resolve, reject) => {
+          rejectLoad = reject;
+          image.onload = resolve;
+          image.onerror = reject;
+          image.src = photo.src;
+        });
+      }
+      if (!isCurrent()) return;
+      image.onload = image.onerror = null;
+      cancelPortraitLoad = null;
+      portraitImage.replaceWith(image);
+      portraitImage = image;
+      portraitStatus.hidden = true;
+      portraitWindow.setAttribute('aria-busy', 'false');
+    } catch {
+      if (!isCurrent()) return;
+      image.onload = image.onerror = null;
+      image.removeAttribute('src');
+      cancelPortraitLoad = null;
+      portraitWindow.setAttribute('aria-busy', 'false');
+      portraitStatus.textContent = 'Unable to load this photograph. Please try again.';
+      portraitStatus.hidden = false;
+    }
+  }
   function showPortrait(index) {
     if (!portraitImage || !portraits.length) return;
+    const request = ++portraitRequest;
+    cancelPortraitLoad?.();
+    cancelPortraitLoad = null;
+    portraitImage.hidden = true;
+    portraitImage.removeAttribute('src');
+    portraitImage.alt = '';
+    portraitWindow.setAttribute('aria-busy', 'true');
+    portraitStatus.textContent = 'Loading photograph…';
+    portraitStatus.hidden = false;
     portraitIndex = (index + portraits.length) % portraits.length;
     const photo = portraits[portraitIndex];
-    portraitImage.src = photo.src;
-    portraitImage.alt = photo.alt;
-    portraitImage.width = photo.width;
-    portraitImage.height = photo.height;
-    portraitImage.style.objectPosition = photo.position || '50% 50%';
     $('#portrait-position').textContent = `${portraitIndex + 1} / ${portraits.length}`;
     $('#portrait-label').textContent = photo.label;
     $$('[data-portrait-index]').forEach(button => {
@@ -163,7 +215,8 @@
       button.classList.toggle('is-active', active);
       button.setAttribute('aria-pressed', String(active));
     });
-    // Warm the next image while the current one is being viewed.
+    void loadPortrait(photo, request);
+    // Warm the next image without ever displaying a pending or stale request.
     const next = new Image();
     next.src = portraits[(portraitIndex + 1) % portraits.length].src;
   }

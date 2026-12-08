@@ -443,6 +443,8 @@ html[data-theme=dark] .paper-links>a:first-child{color:var(--on-accent)}
 .portrait-window{display:block;width:100%;padding:0;border:0;aspect-ratio:4/5;background:var(--paper);text-align:inherit;cursor:pointer}
 .portrait-window img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:none}
 .portrait-card:hover img{filter:none}
+.portrait-load-status{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px;color:var(--muted);font-size:14px;line-height:1.7;text-align:center}
+.portrait-window img[hidden],.portrait-load-status[hidden]{display:none!important}
 .portrait-switch-hint{position:absolute;left:12px;bottom:12px;padding:5px 10px;border:1px solid #ffffff55;border-radius:6px;background:#272E2ACC;color:#fff;font-size:12px;line-height:1.6;backdrop-filter:blur(8px)}
 .portrait-caption{gap:12px}
 .portrait-position{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}

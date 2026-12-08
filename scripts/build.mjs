@@ -108,7 +108,6 @@ export async function build({ quiet = false, clean = true } = {}) {
   const serialized = JSON.stringify(sourceData).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
   await writeFile(path.join(dist, 'data', 'content.js'), `window.SITE_DATA = ${serialized};\n`);
   await writeFile(path.join(dist, 'data', 'translations.js'), `window.SITE_TRANSLATIONS = ${JSON.stringify(translations).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n`);
-  await writeFile(path.join(dist, 'index.html'), index);
   const labels = Object.fromEntries(photographyCategories.map(category => [category.id, category.label]));
   const filterCategories = [{ id: 'All', label: 'All photographs', labelZh: '全部作品' }, ...photographyCategories];
   const filters = filterCategories.map(category => `<button class="filter-button${category.id === 'All' ? ' is-active' : ''}" data-photo-filter="${escape(category.id)}" type="button" aria-pressed="${category.id === 'All'}" title="${escape(category.label)}"><span>${escape(category.label)}</span><span class="filter-count">${category.id === 'All' ? photographs.length : photographs.filter(photo => photo.category === category.id).length}</span></button>`).join('');
@@ -124,10 +123,12 @@ export async function build({ quiet = false, clean = true } = {}) {
   }
   // A fresh viewer must use the matching loading logic, styles, and messages,
   // even when a visitor still has the previous release in the browser cache.
-  for (const file of ['gallery.js', 'reading.css', 'data/content.js', 'data/translations.js']) {
+  for (const file of ['app.js', 'gallery.js', 'reading.css', 'data/content.js', 'data/translations.js']) {
     const version = createHash('sha256').update(await readFile(path.join(dist, file))).digest('hex').slice(0, 12);
+    index = index.replaceAll(`"${file}"`, `"${file}?v=${version}"`);
     photography = photography.replaceAll(`"${file}"`, `"${file}?v=${version}"`);
   }
+  await writeFile(path.join(dist, 'index.html'), index);
   await writeFile(path.join(dist, 'photography.html'), photography);
   if (!quiet) console.log(`Built ${publications.length} publications, ${news.length} news updates, ${photographs.length} photographs.\nStatic website: ${dist}`);
   return { profile, publications, photographs, news, portraits, photographyCategories };
